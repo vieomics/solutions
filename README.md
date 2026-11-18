@@ -31,6 +31,7 @@ so they can be used as blog companions and teaching exercises.
 | [single-cell-examples](single-cell-examples/) | Small count matrix for scRNA QC, normalisation, clustering, annotation, spatial maps and doublets. |
 | [repeat-expansion-igv](repeat-expansion-igv/) | Inspect repeat expansions and MSI loci in IGV Web with streamed GIAB alignments. |
 | [hbv-genome-short-read-analysis](hbv-genome-short-read-analysis/) | Reproducible whole-genome analysis of five Illumina HBV runs from PRJNA659786 plus ten curated GenBank references: nf-core/viralrecon, circular-genome mapping, MAFFT, IQ-TREE 2, recombination screening, overlapping-ORF variant annotation, figures and summary tables. |
+| [pa-st1971-amr-reanalysis](pa-st1971-amr-reanalysis/) | Single-sample AMR reanalysis of *Pseudomonas aeruginosa* ST1971 from Nguyen et al. (2026) — [doi:10.1016/j.jgar.2026.03.007](https://doi.org/10.1016/j.jgar.2026.03.007). Starts from `CP196749.1`, stages AMRFinderPlus/CARD databases from the public OmicsLab workspace, and runs MLST, AMRFinderPlus, CARD-RGI and VFDB with committed results, figures and summary tables. |
 | [ndm-truncation-reanalysis](ndm-truncation-reanalysis/) | Read-level reanalysis of the reported `blaNDM` truncations in Dung et al. (2025), *Annals of Clinical Microbiology and Antimicrobials* — [doi:10.1186/s12941-025-00818-3](https://doi.org/10.1186/s12941-025-00818-3). Includes `nf-core/bacass` assembly and a per-sample OmicsLab job workflow. |
 
 ## Layout
@@ -45,12 +46,15 @@ solutions/
 │   └── pixi.lock
 ├── ...
 ├── hbv-genome-short-read-analysis/
+├── pa-st1971-amr-reanalysis/
 └── ndm-truncation-reanalysis/
 ```
 
 Every example uses [pixi](https://pixi.sh) for its environment. Generated
-outputs (`results/`, `work/`, `.pixi/`) are git-ignored; the repository holds
-code, inputs and reference tables, not large outputs.
+outputs (`work/`, `.pixi/`) and large artifacts (databases, raw reads, BAMs,
+raw annotation dumps) are git-ignored. A few solutions also commit a small,
+curated `results/` set used by their walkthrough; each `results/README.md`
+explains what is included.
 
 ## Adding a solution
 
@@ -62,8 +66,14 @@ code, inputs and reference tables, not large outputs.
    the repository root.
 4. Prefer generated or tiny public data. A reader should be able to finish the
    example on a laptop.
-5. Put long-form write-ups and figures in `docs/`.
-6. Keep generated outputs (`results/`, `work/`, `.pixi/`) out of git.
+5. Prefer a single `README.md` walkthrough that a beginner can follow from
+   inputs to results; put long background notes and figures in `docs/` only
+   when they do not fit the main guide.
+6. Commit a small reference result set under `results/` when it is part of the
+   walkthrough (the HBV and PA solutions do this). Keep large or generated
+   artifacts out of git: databases, raw reads, BAMs, raw annotation files,
+   `work/`, `.pixi/` and caches. Explain what is committed in
+   `results/README.md` and summarise the key tables in `manifests/`.
 
 The root `.gitignore` covers the common generated paths for every solution;
 each solution may add its own `.gitignore` for local exceptions.
