@@ -1,0 +1,13 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "git-version-control"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+git = ">=2.45"
+
+[tasks]
+demo = "mkdir -p results && bash bin/demo.sh > results/git-log.txt"
+all = { depends-on = ["demo"] }
