@@ -1,0 +1,17 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge", "bioconda"]
+name = "coverage-mosdepth"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+samtools = ">=1.21"
+mosdepth = ">=0.3"
+python = ">=3.12"
+
+[tasks]
+example = "python bin/make_example.py --ref data/ref.fa --sam data/reads.sam"
+bam = "mkdir -p results && samtools view -b data/reads.sam | samtools sort -o results/reads.bam && samtools index results/reads.bam"
+coverage = "mosdepth results/coverage results/reads.bam"
+all = { depends-on = ["example", "bam", "coverage"] }
