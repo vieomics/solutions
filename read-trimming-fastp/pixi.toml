@@ -1,0 +1,15 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge", "bioconda"]
+name = "read-trimming-fastp"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+fastp = ">=0.23"
+python = ">=3.12"
+
+[tasks]
+example = "python bin/make_example.py --out data/raw.fastq"
+trim = "fastp -i data/raw.fastq -o results/trimmed.fastq --adapter_sequence AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --html results/fastp.html --json results/fastp.json 2> results/fastp.log; true"
+all = { depends-on = ["example", "trim"] }
