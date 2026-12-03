@@ -1,0 +1,15 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge", "bioconda"]
+name = "assembly-qc-quast"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+quast = ">=5.3"
+python = "3.11.*"
+
+[tasks]
+example = "python bin/make_example.py --ref data/ref.fa --assembly data/assembly.fa"
+qc = "quast data/assembly.fa -r data/ref.fa -o results/quast --min-contig 50"
+all = { depends-on = ["example", "qc"] }
