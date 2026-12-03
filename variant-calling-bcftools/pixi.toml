@@ -1,0 +1,16 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge", "bioconda"]
+name = "variant-calling-bcftools"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+bcftools = ">=1.21"
+samtools = ">=1.21"
+python = ">=3.12"
+
+[tasks]
+example = "mkdir -p data results && python bin/make_example.py --ref data/ref.fa --sam data/reads.sam"
+call = "mkdir -p results && samtools view -b data/reads.sam | samtools sort -o results/reads.bam && samtools index results/reads.bam && bcftools mpileup -f data/ref.fa results/reads.bam -Ou | bcftools call -mv -Ov -o results/calls.vcf && bcftools query -f '%CHROM\\t%POS\\t%REF\\t%ALT\\t%QUAL\\n' results/calls.vcf > results/calls.tsv"
+all = { depends-on = ["example", "call"] }
