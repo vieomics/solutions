@@ -1,0 +1,15 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "stats-simulations"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+numpy = ">=1.26"
+
+[tasks]
+fdr = "mkdir -p results && python bin/fdr.py > results/fdr.txt"
+power = "mkdir -p results && python bin/power.py > results/power.txt"
+all = { depends-on = ["fdr", "power"] }
