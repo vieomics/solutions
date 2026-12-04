@@ -1,0 +1,16 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge", "bioconda"]
+name = "multiqc-reporting"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+fastp = ">=0.23"
+multiqc = ">=1.27"
+python = ">=3.12"
+
+[tasks]
+example = "python bin/make_example.py --out data/reads.fastq"
+qc = "fastp -i data/reads.fastq -o results/trimmed.fastq --html results/fastp.html --json results/fastp.json --adapter_sequence AGATCGGAAGAGCACACGTCTGAACTCCAGTCA 2> /dev/null; multiqc results --outdir results/multiqc --force -q"
+all = { depends-on = ["example", "qc"] }
