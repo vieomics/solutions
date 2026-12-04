@@ -1,0 +1,16 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "metagenomics-16s-mag"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+
+[tasks]
+assign = "mkdir -p results && python bin/assign_16s.py --refs data/silva_refs.tsv --asvs data/asvs.tsv --out results/assignments.tsv"
+picrust = "mkdir -p results && python bin/picrust_table.py --asvs data/asvs.tsv --pathways data/pathways.tsv --out results/pathways.tsv"
+binning = "mkdir -p results && python bin/bin_contigs.py --contigs data/contigs.tsv --out results/bins.tsv"
+qc = "mkdir -p results && python bin/mag_qc.py --mags data/mags.tsv --out results/mag_qc.tsv"
+all = { depends-on = ["assign", "picrust", "binning", "qc"] }

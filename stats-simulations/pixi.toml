@@ -12,4 +12,10 @@ numpy = ">=1.26"
 [tasks]
 fdr = "mkdir -p results && python bin/fdr.py > results/fdr.txt"
 power = "mkdir -p results && python bin/power.py > results/power.txt"
-all = { depends-on = ["fdr", "power"] }
+compositional = "mkdir -p results && python bin/compositional.py > results/compositional.txt"
+confounding = "mkdir -p results && python bin/confounding.py > results/confounding.txt"
+batch-correction = "mkdir -p results && python bin/batch_correction.py > results/batch_correction.txt"
+batch-effects-rna = "mkdir -p results && python bin/batch_effects_rna.py > results/batch_effects_rna.txt"
+batch-effects-multiomics = "mkdir -p results && python bin/batch_effects_multiomics.py > results/batch_effects_multiomics.txt"
+study-design = "mkdir -p results && python bin/study_design.py > results/study_design.txt"
+all = { depends-on = ["fdr", "power", "compositional", "confounding", "batch-correction", "batch-effects-rna", "batch-effects-multiomics", "study-design"] }
