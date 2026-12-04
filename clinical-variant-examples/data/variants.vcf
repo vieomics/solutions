@@ -1,0 +1,16 @@
+##fileformat=VCFv4.2
+##FILTER=<ID=PASS,Description="all filters passed">
+##INFO=<ID=AF,Number=A,Type=Float,Description="Allele frequency in gnomAD-like population data">
+##INFO=<ID=GENE,Number=1,Type=String,Description="Affected gene">
+##INFO=<ID=CONSEQUENCE,Number=1,Type=String,Description="Predicted consequence">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr1	100124	.	A	G	60	PASS	AF=0.42;GENE=GENE1;CONSEQUENCE=missense_variant
+chr1	124500	.	AT	A	60	PASS	AF=0.00002;GENE=GENE2;CONSEQUENCE=frameshift_variant
+chr2	305112	.	T	C	60	PASS	AF=0.003;GENE=GENE3;CONSEQUENCE=synonymous_variant
+chr2	411800	.	G	T	60	PASS	AF=0.00001;GENE=GENE4;CONSEQUENCE=splice_donor_variant
+chr3	512344	.	G	T	60	PASS	AF=0.011;GENE=GENE5;CONSEQUENCE=missense_variant
+chr3	620099	.	A	G	60	PASS	AF=0.00005;GENE=GENE6;CONSEQUENCE=intron_variant
+chr4	701233	.	C	T	60	PASS	AF=0.000008;GENE=GENE7;CONSEQUENCE=stop_gained
+chr4	812456	.	T	A	60	PASS	AF=0.0002;GENE=GENE8;CONSEQUENCE=missense_variant
+chr5	903777	.	A	T	60	PASS	AF=0.004;GENE=GENE9;CONSEQUENCE=5_prime_UTR_variant
+chr5	950102	.	G	C	60	PASS	AF=0.00003;GENE=GENE10;CONSEQUENCE=missense_variant

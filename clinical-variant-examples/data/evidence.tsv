@@ -1,0 +1,8 @@
+variant	gene	clinvar_significance	clinvar_stars	gnomad_af	cosmic_count
+chr1:100124A>G	GENE1	Pathogenic	3	0.0000042	0
+chr1:124500AT>A	GENE2	Likely_pathogenic	2	0.000011	0
+chr2:305112T>C	GENE3	Benign	4	0.183	0
+chr2:411800G>T	GENE4	Uncertain_significance	1	0.0004	2
+chr3:620099A>G	GENE5	not_listed	0	0.007	0
+chr4:701233C>T	GENE6	Pathogenic	2	0.000008	45
+chr4:812456T>A	GENE7	Conflicting	2	0.0009	1

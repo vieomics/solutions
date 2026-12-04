@@ -1,0 +1,9 @@
+chrom	pos	ref	alt	gene	transcript	consequence	impact	hgvs_c	hgvs_p
+chr1	100124	A	G	GENE1	ENST000001	missense_variant	MODERATE	c.346A>G	p.Arg116Gly
+chr1	124500	AT	A	GENE2	ENST000002	frameshift_variant	HIGH	c.215del	p.Gly73Valfs*4
+chr2	305112	T	C	GENE3	ENST000003	synonymous_variant	LOW	c.126T>C	p.Pro42=
+chr2	411800	G	T	GENE4	ENST000004	splice_donor_variant	HIGH	c.499+1G>T	.
+chr3	620099	A	G	GENE5	ENST000005	intron_variant	MODIFIER	c.100+34A>G	.
+chr4	701233	C	T	GENE6	ENST000006	stop_gained	HIGH	c.812C>T	p.Ser271*
+chr4	812456	T	A	GENE7	ENST000007	5_prime_UTR_variant	MODIFIER	c.-42T>A	.
+chr5	950102	G	C	GENE8	ENST000008	missense_variant	MODERATE	c.770G>C	p.Gly257Ala

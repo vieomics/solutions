@@ -1,0 +1,11 @@
+gene	star_allele	defining_variant	function	activity
+CYP2C19	*1	-	normal	1
+CYP2C19	*2	rs4244285A	loss_of_function	0
+CYP2C19	*3	rs4986893G	loss_of_function	0
+CYP2C19	*17	rs12248560C	increased_function	2
+CYP2D6	*1	-	normal	1
+CYP2D6	*4	rs3892097C	loss_of_function	0
+CYP2D6	*10	rs1065852G	decreased_function	0.5
+DPYD	*1	-	normal	1
+DPYD	*2A	rs3918290G	loss_of_function	0
+DPYD	*13	rs55886062A	loss_of_function	0
