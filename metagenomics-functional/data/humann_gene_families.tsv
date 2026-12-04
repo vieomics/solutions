@@ -1,0 +1,15 @@
+gene_family	step	pathway	pathway_steps	species	abundance
+K00844	1	glycolysis	6	Bacteroides	210
+K01810	2	glycolysis	6	Bacteroides	185
+K01810	2	glycolysis	6	Escherichia	90
+K00852	3	glycolysis	6	Bacteroides	160
+K01623	4	glycolysis	6	Escherichia	120
+K00134	5	glycolysis	6	Bacteroides	140
+K01647	1	TCA cycle	8	Bacteroides	95
+K01647	1	TCA cycle	8	Escherichia	60
+K00657	2	TCA cycle	8	Bacteroides	88
+K00031	3	TCA cycle	8	Escherichia	70
+K01676	4	TCA cycle	8	Bacteroides	55
+K02527	1	LPS biosynthesis	4	Bacteroides	40
+K02528	2	LPS biosynthesis	4	Bacteroides	38
+K03657	3	LPS biosynthesis	4	Escherichia	25

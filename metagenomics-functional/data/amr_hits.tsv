@@ -1,0 +1,15 @@
+gene	contig	pct_identity	pct_coverage	intrinsic
+blaTEM-1	contig_1	100.0	98	no
+blaTEM-1	contig_4	99.2	97	no
+blaCTX-M-15	contig_2	97.5	96	no
+blaOXA-1	contig_2	72.4	99	no
+tet(A)	contig_3	95.1	62	no
+tet(W)	contig_5	93.0	88	no
+mecA	contig_6	88.9	91	no
+vanA	contig_7	99.8	95	no
+sul1	contig_1	96.2	45	no
+ampC	contig_8	99.0	100	yes
+qnrS1	contig_9	91.3	79	no
+mcr-1	contig_10	98.6	93	no
+msrA	contig_11	94.4	90	no
+fosA	contig_12	84.0	96	no
