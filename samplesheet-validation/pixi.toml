@@ -1,0 +1,14 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "samplesheet-validation"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+
+[tasks]
+example = "mkdir -p data results && python bin/make_example.py --out data/samplesheet.csv"
+check = "python bin/validate.py data/samplesheet.csv --root data | tee results/report.txt"
+all = { depends-on = ["example", "check"] }
