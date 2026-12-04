@@ -1,0 +1,15 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge", "bioconda"]
+name = "annotation-prokka"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+prokka = ">=1.14"
+python = ">=3.9,<3.11"
+
+[tasks]
+example = "mkdir -p data results && python bin/make_example.py --out data/contigs.fa"
+annotate = "prokka data/contigs.fa --outdir results/prokka --prefix demo --kingdom Bacteria --locustag DEMO --quiet"
+all = { depends-on = ["example", "annotate"] }
