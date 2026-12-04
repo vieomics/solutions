@@ -1,0 +1,21 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "clinical-variant-examples"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+
+# Everything uses the Python standard library only: the point is the logic of
+# filtering, inheritance, CNV calls, star alleles, annotation and evidence —
+# not installing VEP, SnpEff or the clinical databases.
+[tasks]
+filter = "python bin/filter_rare.py"
+trio = "python bin/trio_inheritance.py"
+cnv = "python bin/cnv_summary.py"
+pgx = "python bin/pgx_diplotype.py"
+annotate = "python bin/annotation_table.py"
+evidence = "python bin/database_evidence.py"
+all = { depends-on = ["filter", "trio", "cnv", "pgx", "annotate", "evidence"] }

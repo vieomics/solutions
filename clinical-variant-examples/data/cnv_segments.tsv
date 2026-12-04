@@ -1,0 +1,9 @@
+sample	chrom	start	end	copy_number
+proband	chr1	100000	135000	1
+proband	chr1	500000	560000	3
+proband	chr2	200000	245000	1
+proband	chr3	800000	810000	3
+father	chr1	105000	130000	1
+father	chr2	200000	245000	1
+mother	chr3	800000	808000	3
+mother	chr5	400000	460000	1

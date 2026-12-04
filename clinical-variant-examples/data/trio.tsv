@@ -1,0 +1,9 @@
+variant	gene	chrom	pos	father	mother	child
+v1	GENE_A	chr1	100000	0/0	0/0	0/1
+v2	GENE_B	chr1	200000	0/1	0/1	1/1
+v3	GENE_C	chr2	300000	0/1	0/0	0/1
+v4	GENE_D	chr2	400000	0/0	0/1	0/1
+v5	GENE_E	chr3	500000	0/1	0/0	0/1
+v6	GENE_E	chr3	500500	0/0	0/1	0/1
+v7	GENE_F	chr4	600000	0/0	0/0	0/0
+v8	GENE_G	chr5	700000	0/1	0/1	./.
