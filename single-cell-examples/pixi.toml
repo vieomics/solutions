@@ -1,0 +1,20 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "single-cell-examples"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+
+# Everything uses the Python standard library only: the point is the logic,
+# not a full Scanpy or Seurat pipeline.
+[tasks]
+qc = "python bin/counts_qc.py"
+normalize = "python bin/normalize_cluster.py"
+annotate = "python bin/annotate_cells.py"
+spatial = "python bin/spatial_map.py"
+artefacts = "python bin/doublets_dropout.py"
+workflow = "python bin/counts_qc.py && python bin/normalize_cluster.py && python bin/annotate_cells.py"
+all = { depends-on = ["workflow", "spatial", "artefacts"] }
