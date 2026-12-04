@@ -1,0 +1,9 @@
+target	kind	amplicon_reads	shotgun_reads
+Bacteroides	taxon	1840	2140
+Escherichia/Shigella	taxon	980	760
+Bifidobacterium	taxon	640	260
+Streptococcus	taxon	520	690
+Candida (ITS)	taxon	0	45
+blaTEM-1	gene	0	38
+tet(W)	gene	0	52
+mcr-1	gene	0	6

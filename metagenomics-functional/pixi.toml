@@ -1,0 +1,18 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "metagenomics-functional"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+
+[tasks]
+assays = "mkdir -p results && python bin/compare_assays.py | tee results/assays.txt"
+humann = "mkdir -p results && python bin/humann_pathways.py | tee results/humann.txt"
+amr = "mkdir -p results && python bin/amr_hits.py | tee results/amr.txt"
+vfdb = "mkdir -p results && python bin/vfdb_hits.py | tee results/vfdb.txt"
+kegg = "mkdir -p results && python bin/kegg_pathways.py | tee results/kegg.txt"
+pangenome = "mkdir -p results && python bin/pangenome.py | tee results/pangenome.txt"
+all = { depends-on = ["assays", "humann", "amr", "vfdb", "kegg", "pangenome"] }

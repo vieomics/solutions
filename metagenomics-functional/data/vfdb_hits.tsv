@@ -1,0 +1,15 @@
+accession	gene	vf_category	contig	pct_identity	pct_coverage	dataset
+VF_0001	fimH	adherence	contig_1	98.4	99	core
+VF_0002	bap	adherence	contig_2	76.2	95	core
+VF_0003	icaA	adherence	contig_3	92.1	88	core
+VF_0010	hlyA	toxin	contig_4	99.0	97	core
+VF_0011	lytA	toxin	contig_5	85.7	71	core
+VF_0020	sipA	invasion	contig_6	94.6	93	core
+VF_0021	pagC	invasion	contig_7	81.8	82	backup
+VF_0030	secA	secretion	contig_8	97.3	96	core
+VF_0031	sctC	secretion	contig_9	91.5	64	backup
+VF_0040	fliC	motility	contig_10	88.9	99	core
+VF_0041	hag	motility	contig_11	74.3	98	core
+VF_0050	capA	immune evasion	contig_12	93.2	90	core
+VF_0051	pnuC	immune evasion	contig_13	86.0	41	backup
+VF_0060	pspC	immune evasion	contig_14	90.7	85	core
