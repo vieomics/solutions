@@ -1,0 +1,21 @@
+cell_id,cell_type,donor
+T01,T cell,D1
+T02,T cell,D2
+T03,T cell,D3
+T04,T cell,D1
+T05,T cell,D2
+T06,T cell,D3
+T07,T cell,D1
+B01,B cell,D1
+B02,B cell,D2
+B03,B cell,D3
+B04,B cell,D1
+M01,monocyte,D2
+M02,monocyte,D3
+M03,monocyte,D1
+M04,monocyte,D2
+M05,monocyte,D3
+E01,epithelial,D2
+D01,doublet (T+B),D3
+Q01,low-quality,D1
+Q02,ambient,D2
