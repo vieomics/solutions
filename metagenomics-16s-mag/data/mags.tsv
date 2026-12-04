@@ -1,0 +1,6 @@
+bin_id	contigs	length_bp	gc	markers_found	markers_expected	markers_duplicated	dup_cov_pattern	rrna_operons	trnas
+MAG_A	12	3410000	0.642	100	104	1	coherent	1	24
+MAG_B	48	2870000	0.351	60	104	2	coherent	0	12
+MAG_C	21	1980000	0.517	96	104	9	coherent	1	20
+MAG_D	86	690000	0.588	30	104	0	none	0	2
+MAG_E	9	1230000	0.389	94	104	3	discordant	1	19

@@ -1,0 +1,13 @@
+genus	pathway	copies	source
+Escherichia	Glycolysis I	12	direct
+Escherichia	TCA cycle VIII	8	direct
+Escherichia	Lipopolysaccharide biosynthesis	18	direct
+Salmonella	Glycolysis I	12	direct
+Salmonella	TCA cycle VIII	8	direct
+Salmonella	Flagellar assembly	22	direct
+Enterobacter	Glycolysis I	12	Escherichia
+Enterobacter	TCA cycle VIII	8	Escherichia
+Bacteroides	Glycolysis I	10	direct
+Bacteroides	Starch and sucrose metabolism	14	direct
+Lactobacillus	Glycolysis I	14	direct
+Lactobacillus	Pentose phosphate pathway	9	direct
