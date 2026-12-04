@@ -1,0 +1,16 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "shell-basics"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+bash = ">=5.2"
+gawk = "*"
+coreutils = "*"
+
+[tasks]
+example = "mkdir -p data results && printf 'sample\\treads\\nS1\\t120\\nS2\\t300\\nS3\\t85\\n' > data/counts.tsv"
+report = "bash bin/report.sh data/counts.tsv | tee results/report.txt"
+all = { depends-on = ["example", "report"] }
