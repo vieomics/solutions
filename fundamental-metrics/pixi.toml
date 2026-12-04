@@ -1,0 +1,22 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "fundamental-metrics"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+
+[tasks]
+fastq = "python bin/inspect_fastq.py"
+phred = "python bin/phred.py"
+profile = "python bin/quality_profile.py"
+adapter = "python bin/find_adapter.py"
+gc = "python bin/gc_content.py"
+insert = "python bin/insert_size.py"
+mapq = "python bin/mapq_summary.py"
+n50 = "python bin/n50.py"
+vaf = "python bin/vaf.py"
+rg = "python bin/read_groups.py"
+all = { depends-on = ["fastq", "phred", "profile", "adapter", "gc", "insert", "mapq", "n50", "vaf", "rg"] }
