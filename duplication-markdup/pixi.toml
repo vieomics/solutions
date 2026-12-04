@@ -1,0 +1,15 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge", "bioconda"]
+name = "duplication-markdup"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+samtools = ">=1.21"
+python = ">=3.12"
+
+[tasks]
+example = "python bin/make_example.py --out data/reads.sam"
+dedup = "mkdir -p results && samtools sort -n -o results/namesort.bam data/reads.sam && samtools fixmate -m results/namesort.bam results/fixmate.bam && samtools sort -o results/possort.bam results/fixmate.bam && samtools markdup results/possort.bam results/markdup.bam && samtools flagstat results/markdup.bam > results/flagstat.txt"
+all = { depends-on = ["example", "dedup"] }

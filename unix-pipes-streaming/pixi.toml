@@ -1,0 +1,17 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "unix-pipes-streaming"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+gzip = "*"
+coreutils = "*"
+gawk = "*"
+
+[tasks]
+example = "python bin/make_example.py --out data/reads.fastq"
+stream = "gzip -c data/reads.fastq | gzip -dc | awk 'NR%4==2 {reads++; bases+=length($0)} END {printf \"reads=%d mean_length=%.1f\\n\", reads, bases/reads}' | tee results/summary.txt"
+all = { depends-on = ["example", "stream"] }
