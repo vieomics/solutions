@@ -11,10 +11,10 @@ pixi install
 pixi run serve
 ```
 
-Open <http://localhost:8000>. The default view is the HTT CAG repeat:
+Open <http://localhost:8000>. The default view is the FMR1 CGG repeat:
 
 ```text
-chr4:3,074,850-3,074,960
+chrX:147,911,950-147,912,160
 ```
 
 Use the preset buttons, the IGV search box, or a URL parameter:
@@ -44,9 +44,9 @@ The server exposes `Access-Control-Allow-Origin: *` and `Accept-Ranges: bytes`, 
 
 ## What to look at
 
-### HTT CAG repeat
+### FMR1 CGG repeat
 
-`screenshots/htt-cag-four-platforms.png` shows 111 bp around the HTT CAG repeat. The sequence ruler includes the CAG tract; the four tracks show how each technology covers it.
+`screenshots/fmr1-cgg-four-platforms.png` shows 211 bp around the FMR1 CGG repeat. This is the useful negative example: Illumina and MGI show a coverage dip over the GC-rich repeat, while ONT and PacBio read across it. The same view at HTT (`chr4:3,074,850-3,074,960`) shows a normal CAG tract and its read support.
 
 - Illumina and MGI reads are short relative to a pathogenic expansion; a read can cross a normal or moderately expanded allele, but not a very large one.
 - ONT ultralong and PacBio HiFi reads cross the whole view and can carry the repeat length in one molecule.
@@ -76,5 +76,6 @@ The same wrapper works for DMPK, FMR1, C9orf72, ATXN loci or any MSI marker. The
 index.html                         IGV Web page and track definitions
 pixi.toml                          python + static server
 screenshots/htt-cag-four-platforms.png
+screenshots/fmr1-cgg-four-platforms.png
 screenshots/bat25-msi-four-platforms.png
 ```
