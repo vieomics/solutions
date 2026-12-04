@@ -1,0 +1,14 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "kmer-counting"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = ">=3.12"
+
+[tasks]
+example = "mkdir -p data results && python bin/make_example.py --out data/sequence.fa"
+count = "python bin/count_kmers.py data/sequence.fa --k 15 > results/kmers.tsv"
+all = { depends-on = ["example", "count"] }
