@@ -1,0 +1,15 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge", "bioconda"]
+name = "seqkit-16s-stats"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+seqkit = ">=2.8"
+python = ">=3.12"
+
+[tasks]
+example = "mkdir -p data results && python bin/make_example.py --out data/amplicons.fasta"
+stats = "seqkit stats -a data/amplicons.fasta | tee results/stats.txt && seqkit fx2tab -nl data/amplicons.fasta | awk -F'\\t' '{print $1\"\\t\"$3}' > results/lengths.tsv"
+all = { depends-on = ["example", "stats"] }
