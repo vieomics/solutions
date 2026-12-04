@@ -1,0 +1,10 @@
+[project]
+name = "repeat-expansion-igv"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-64", "osx-arm64"]
+
+[dependencies]
+python = ">=3.11"
+
+[tasks]
+serve = "python -m http.server 8000"
