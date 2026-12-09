@@ -141,13 +141,15 @@ p ≈ **0.0005** over 2,000 permutations). If the split had been random and only
 the IDs renumbered, the cohorts would be exchangeable in feature space. They
 are not.
 
-A PCA of the standardized features shows the same shift along PC1 (28.6% of
-the variance): PC1 is mostly positive for the training block and mostly
-negative for the test block, and it tracks the patient-number order
-(`docs/figures/pca_split.png`). The consequence is that the released test set
-behaves like a later/batch-shifted holdout, not a random holdout, and its
-performance cannot be interpreted as the result of random split-half
-validation.
+A PCA of the standardized features shows only a **modest** shift along PC1
+(28.6% of the variance; `docs/figures/pca_split.png`); it does not produce a
+clean separation. The k-NN view is clearer (`docs/figures/knn_split.png`):
+the observed same-cohort neighbour fraction is **0.601**, vs **0.499 ± 0.008**
+under random assignment. Among training samples, 67% of their 10 nearest
+neighbours are also training samples; among test samples, 53% are test
+samples. The consequence is that the released test set behaves like a
+later/batch-shifted holdout, not a random holdout, and its performance cannot
+be interpreted as the result of random split-half validation.
 
 This matters because the test set is the main evidence for generalisation. A
 class-blocked split can make the test set easier or harder depending on how

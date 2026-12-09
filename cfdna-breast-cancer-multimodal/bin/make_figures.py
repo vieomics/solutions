@@ -16,6 +16,7 @@ import numpy as np
 import pandas as pd
 from sklearn.decomposition import PCA
 from sklearn.metrics import roc_curve
+from sklearn.neighbors import NearestNeighbors
 from sklearn.preprocessing import StandardScaler
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -127,7 +128,7 @@ def figure_pca_split() -> None:
         )
     ax.set_xlabel(f"PC1 ({explained[0]:.1f}% variance)")
     ax.set_ylabel(f"PC2 ({explained[1]:.1f}% variance)")
-    ax.set_title("PCA: cohort shift along PC1")
+    ax.set_title("PCA: only a modest cohort shift")
     ax.set_ylim(-45, 90)  # a few high-PC2 outliers are clipped for visibility
     ax.legend(frameon=True, framealpha=0.9, loc="upper left")
     ax.axhline(0, color="grey", linewidth=0.5, alpha=0.4)
@@ -172,6 +173,86 @@ def figure_pca_split() -> None:
 
     fig.tight_layout()
     fig.savefig(FIGURES / "pca_split.png")
+    plt.close(fig)
+
+
+def figure_knn_split() -> None:
+    discovery = load_discovery()
+    audit = load_json(RESULTS / "audit.json")
+    features = feature_columns(discovery)
+    cohort = (discovery["Cohort"] == "test").to_numpy(dtype=int)
+    scaled = StandardScaler().fit_transform(discovery[features].to_numpy(dtype=float))
+    k = 10
+    neighbours = (
+        NearestNeighbors(n_neighbors=k + 1)
+        .fit(scaled)
+        .kneighbors(scaled, return_distance=False)[:, 1:]
+    )
+    same_count = (cohort[neighbours] == cohort[:, None]).sum(axis=1)
+    knn = audit["split"]["knn_adversarial"]
+
+    colors = {0: "#2c7fb8", 1: "#d95f0e"}
+    labels = {0: "train", 1: "test"}
+    fig, axes = plt.subplots(1, 3, figsize=(13.6, 4.0))
+
+    ax = axes[0]
+    bins = np.arange(-0.5, k + 1.5, 1)
+    for value in [0, 1]:
+        ax.hist(
+            same_count[cohort == value],
+            bins=bins,
+            density=True,
+            alpha=0.55,
+            color=colors[value],
+            label=labels[value],
+        )
+    ax.axvline(k / 2, color="black", linestyle="--", linewidth=1, label="null (k/2)")
+    ax.set_xlabel(f"same-cohort neighbours (of {k})")
+    ax.set_ylabel("Density")
+    ax.set_title("k-NN: neighbour enrichment")
+    ax.legend(frameon=False)
+    ax.spines[["top", "right"]].set_visible(False)
+
+    ax = axes[1]
+    composition = np.zeros((2, 2))
+    for sample_cohort in [0, 1]:
+        mask = cohort == sample_cohort
+        for neighbour_cohort in [0, 1]:
+            composition[sample_cohort, neighbour_cohort] = (
+                cohort[neighbours[mask]] == neighbour_cohort
+            ).mean()
+    image = ax.imshow(composition, cmap="RdBu_r", vmin=0.3, vmax=0.7)
+    for i in range(2):
+        for j in range(2):
+            ax.text(j, i, f"{composition[i, j]:.2f}", ha="center", va="center", fontsize=10)
+    ax.set_xticks([0, 1], ["train", "test"])
+    ax.set_yticks([0, 1], ["train", "test"])
+    ax.set_xlabel("neighbour cohort")
+    ax.set_ylabel("sample cohort")
+    ax.set_title("Neighbour composition (null = 0.50)")
+    fig.colorbar(image, ax=ax, fraction=0.046, pad=0.04)
+
+    ax = axes[2]
+    observed = knn["observed_same_cohort_fraction"]
+    null_mean = knn["null_same_cohort_fraction_mean"]
+    null_sd = knn["null_same_cohort_fraction_sd"]
+    ax.bar(
+        [0, 1],
+        [observed, null_mean],
+        yerr=[0, null_sd],
+        color=["#6a51a3", "#bdbdbd"],
+        capsize=5,
+    )
+    ax.set_xticks([0, 1], ["observed", "random\nassignment"])
+    ax.set_ylabel("same-cohort neighbour fraction")
+    ax.set_ylim(0.4, 0.7)
+    ax.set_title("Observed vs permutation null")
+    for i, value in enumerate([observed, null_mean]):
+        ax.text(i, value + 0.01, f"{value:.3f}", ha="center", fontsize=8)
+    ax.spines[["top", "right"]].set_visible(False)
+
+    fig.tight_layout()
+    fig.savefig(FIGURES / "knn_split.png")
     plt.close(fig)
 
 
@@ -299,6 +380,7 @@ def figure_shap() -> None:
 def main() -> None:
     ensure_dirs()
     figure_split_audit()
+    figure_knn_split()
     figure_pca_split()
     figure_roc()
     figure_performance_summary()

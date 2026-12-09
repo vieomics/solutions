@@ -100,18 +100,23 @@ def knn_adversarial_test(
     observed_same_cohort = float((cohort[neighbours] == cohort[:, None]).mean())
     rng = np.random.default_rng(seed)
     null = []
+    null_same = []
     for _ in range(n_permutations):
         permuted = cohort.copy()
         for cls in np.unique(classes):
             idx = np.where(classes == cls)[0]
             permuted[idx] = rng.permutation(permuted[idx])
         null.append(roc_auc_score(permuted, score(permuted)))
+        null_same.append((permuted[neighbours] == permuted[:, None]).mean())
     null = np.asarray(null)
+    null_same = np.asarray(null_same)
     return {
         "k": k,
         "n_permutations": n_permutations,
         "observed_auc": observed_auc,
         "observed_same_cohort_fraction": observed_same_cohort,
+        "null_same_cohort_fraction_mean": float(null_same.mean()),
+        "null_same_cohort_fraction_sd": float(null_same.std(ddof=1)),
         "null_mean": float(null.mean()),
         "null_sd": float(null.std(ddof=1)),
         "null_95th": float(np.percentile(null, 95)),
@@ -162,6 +167,9 @@ def markdown_summary(report: dict) -> str:
     lines.append(f"- random-split null: {knn['null_mean']:.3f} ± {knn['null_sd']:.3f} "
                  f"(95th {knn['null_95th']:.3f}, max {knn['null_max']:.3f} over "
                  f"{knn['n_permutations']} permutations)")
+    lines.append(f"- observed same-cohort neighbour fraction: **{knn['observed_same_cohort_fraction']:.3f}**")
+    lines.append(f"- null same-cohort neighbour fraction: {knn['null_same_cohort_fraction_mean']:.3f} ± "
+                 f"{knn['null_same_cohort_fraction_sd']:.3f}")
     lines.append(f"- empirical p-value: **{knn['empirical_p']:.4f}**")
     lines.append("")
     lines.append("Patient-ID ranges per class:")

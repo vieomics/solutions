@@ -91,6 +91,7 @@ results/
 
 docs/figures/
 ├── split_audit.png
+├── knn_split.png
 ├── pca_split.png
 ├── roc_comparison.png
 ├── performance_summary.png
@@ -126,9 +127,11 @@ not a random holdout:
 * a classifier can predict train vs test from the features with AUC ≈ 0.75
   overall, 0.80 within BC and 0.89 within healthy;
 * a k-NN permutation test rejects “random split, then renumber”: observed
-  AUC 0.740 vs a null of 0.496 ± 0.028 (empirical p ≈ 0.0005);
-* PCA shows the cohort shift along PC1 (28.6% variance), with PC1 tracking the
-  patient-number order (`docs/figures/pca_split.png`).
+  AUC 0.740 vs a null of 0.496 ± 0.028 (empirical p ≈ 0.0005); the observed
+  same-cohort neighbour fraction is 0.601 vs 0.499 ± 0.008 under the null
+  (`docs/figures/knn_split.png`);
+* PCA shows only a **modest** shift along PC1 (28.6% variance) and is kept as
+  a secondary view (`docs/figures/pca_split.png`), not as the main evidence.
 
 The ID pattern could in principle be a renumbering artefact, but the feature
 shift is direct evidence that the two sets are not exchangeable. So the test
@@ -175,6 +178,7 @@ cfdna-breast-cancer-multimodal/
     ├── results.md
     └── figures/
         ├── split_audit.png
+        ├── knn_split.png
         ├── pca_split.png
         ├── roc_comparison.png
         ├── performance_summary.png
