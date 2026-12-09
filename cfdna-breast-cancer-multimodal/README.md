@@ -70,6 +70,12 @@ pixi install
 pixi run fetch          # optional: re-download and verify the committed CSVs
 pixi run all            # audit + paper reproduction + corrected pipeline + figures
 pixi run feature-selection   # optional: re-run the authors' stable selection (~8 min)
+
+# Blog benchmark (separate from the paper reproduction)
+pixi run blog               # family/top-k ablation + model comparison (~12 min)
+pixi run blog-matched-k     # same-feature-budget comparison (~2 min)
+pixi run blog-model-paired  # paired model comparisons (~1 min)
+pixi run blog-figures       # blog figures
 ```
 
 `pixi run all` takes roughly 15–20 minutes: the corrected nested-CV step refits
@@ -96,7 +102,11 @@ docs/figures/
 ├── roc_comparison.png
 ├── performance_summary.png
 ├── feature_families.png
-└── shap_top20.png
+├── shap_top20.png
+├── blog_family_ablation.png
+├── blog_matched_k.png
+├── blog_model_comparison.png
+└── blog_importance_family.png
 ```
 
 ## What reproduces
@@ -152,6 +162,29 @@ ranking performance is robust; the high-specificity operating point is not.
 See [docs/review.md](docs/review.md) for the full review and
 [docs/results.md](docs/results.md) for the result tables.
 
+## Blog benchmark: small panels and model choice
+
+The separate blog analysis (`docs/blog_notes.md`) asks how few features are
+enough and whether LightGBM/XGBoost change the answer. Headline results:
+
+- **84 ME21 features alone:** AUC 0.903 ± 0.005, sensitivity 0.533 at 95%
+  specificity.
+- **84 features selected from all families:** AUC 0.911 ± 0.013. Paired ΔAUC
+  vs ME21: +0.001 (95% CI −0.029 to +0.032). At a small budget, combining
+  assays does not help.
+- **200 / 500 / all features:** AUC 0.926 / 0.933 / 0.948. Combining assays
+  helps at larger budgets, but with diminishing returns.
+- **Model comparison at k=200:** XGBoost 0.926, HistGradientBoosting 0.924,
+  LightGBM 0.923. LightGBM vs XGBoost: ΔAUC −0.007 (p = 0.18). Model choice
+  is not the main lever.
+- **Published 439 features:** 68% CNA, but CNA alone is the weakest family
+  (AUC 0.661 at 84 features). XGBoost’s top 20 features are 55% T_CNA, 25%
+  CNA, 10% ME21 and 10% EM.
+
+Figures: `docs/figures/blog_family_ablation.png`,
+`blog_matched_k.png`, `blog_model_comparison.png`,
+`blog_importance_family.png`.
+
 ## Layout
 
 ```text
@@ -166,7 +199,11 @@ cfdna-breast-cancer-multimodal/
 │   ├── reproduce_paper_pipeline.py
 │   ├── reproduce_feature_selection.py
 │   ├── corrected_pipeline.py
-│   └── make_figures.py
+│   ├── make_figures.py
+│   ├── blog_benchmark.py
+│   ├── blog_matched_k.py
+│   ├── blog_model_paired.py
+│   └── blog_figures.py
 ├── data/
 │   ├── README.md
 │   ├── discovery_features.csv
@@ -176,6 +213,7 @@ cfdna-breast-cancer-multimodal/
 └── docs/
     ├── review.md
     ├── results.md
+    ├── blog_notes.md
     └── figures/
         ├── split_audit.png
         ├── knn_split.png
