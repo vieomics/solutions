@@ -5,6 +5,23 @@ Technologies (ONT) Thalassemia panel run. The run was processed with the
 **nf-variants** workflow. This folder keeps the curated result files and a
 markdown summary; the formatted PDF report is intentionally not included.
 
+## Data source
+
+The example is from the ONT long-read study:
+
+> Rujirachaivej P, Phermthong P, Rattanakoch P, Treeravatananon L, Saelee N,
+> Chaweewattanaskul S, Boonlikit S, Koyvanich A, Panyasai S, Karnpean R,
+> Jomoui W. **Simultaneous detection of thalassemia, hemoglobinopathies, and
+> G6PD variants using long-read nanopore sequencing: genetic complexity and
+> heterogeneity in Thailand.** *PeerJ.* 2026;14:e21605.
+> <https://doi.org/10.7717/peerj.21605>
+
+The study used multiplex long-amplicon PCR covering *HBA1*, *HBA2*, *HBB* and
+*G6PD*, followed by ONT sequencing. The paper reports the raw FASTQ data under
+NCBI BioProject **PRJNA1439314**. This folder contains only the processed
+result files for the example sample; raw reads and the formatted PDF report
+are not included.
+
 ## Sample and report
 
 | Field | Value |
