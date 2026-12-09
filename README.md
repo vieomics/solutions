@@ -33,6 +33,7 @@ so they can be used as blog companions and teaching exercises.
 | [hbv-genome-short-read-analysis](hbv-genome-short-read-analysis/) | Reproducible whole-genome analysis of five Illumina HBV runs from PRJNA659786 plus ten curated GenBank references: nf-core/viralrecon, circular-genome mapping, MAFFT, IQ-TREE 2, recombination screening, overlapping-ORF variant annotation, figures and summary tables. |
 | [pa-st1971-amr-reanalysis](pa-st1971-amr-reanalysis/) | Single-sample AMR reanalysis of *Pseudomonas aeruginosa* ST1971 from Nguyen et al. (2026) — [doi:10.1016/j.jgar.2026.03.007](https://doi.org/10.1016/j.jgar.2026.03.007). Starts from `CP196749.1`, stages AMRFinderPlus/CARD databases from the public OmicsLab workspace, and runs MLST, AMRFinderPlus, CARD-RGI and VFDB with committed results, figures and summary tables. |
 | [ndm-truncation-reanalysis](ndm-truncation-reanalysis/) | Read-level reanalysis of the reported `blaNDM` truncations in Dung et al. (2025), *Annals of Clinical Microbiology and Antimicrobials* — [doi:10.1186/s12941-025-00818-3](https://doi.org/10.1186/s12941-025-00818-3). Includes `nf-core/bacass` assembly and a per-sample OmicsLab job workflow. |
+| [cfdna-breast-cancer-multimodal](cfdna-breast-cancer-multimodal/) | Reproduction and ML-design audit of Van et al. (2025), *BMC Biology* — [doi:10.1186/s12915-025-02371-z](https://doi.org/10.1186/s12915-025-02371-z). Rebuilds the 439-feature XGBoost model from the released cfDNA features, documents the non-random train/test split, and adds a leakage-free nested-CV pipeline. |
 
 ## Layout
 
