@@ -1,0 +1,31 @@
+[workspace]
+authors = ["vieomics"]
+channels = ["conda-forge"]
+name = "cfdna-breast-cancer-multimodal"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+python = "3.12.*"
+pandas = ">=2.2"
+numpy = ">=1.26"
+scipy = ">=1.13"
+scikit-learn = ">=1.5"
+xgboost = ">=2.1"
+lightgbm = ">=4.5"
+matplotlib = ">=3.9"
+seaborn = ">=0.13"
+shap = ">=0.46"
+
+[tasks]
+fetch = "bash bin/fetch_data.sh"
+audit = "python bin/audit_data.py"
+paper = "python bin/reproduce_paper_pipeline.py"
+corrected = "python bin/corrected_pipeline.py"
+figures = "python bin/make_figures.py"
+feature-selection = "python bin/reproduce_feature_selection.py --method kendall"
+blog = "python bin/blog_benchmark.py"
+blog-matched-k = "python bin/blog_matched_k.py"
+blog-model-paired = "python bin/blog_model_paired.py"
+blog-figures = "python bin/blog_figures.py"
+all = "bash bin/run_all.sh"

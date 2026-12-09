@@ -1,0 +1,402 @@
+#!/usr/bin/env python
+"""Audit the released processed feature tables before modelling.
+
+The goal is to separate what the paper says from what the released data
+actually contain: sample counts, feature families, split construction,
+duplicate samples, train/test exchangeability and feature-list provenance.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import pickle
+import sys
+from collections import Counter
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from sklearn.feature_selection import f_classif
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import roc_auc_score
+from sklearn.model_selection import StratifiedKFold, cross_val_score
+from sklearn.neighbors import NearestNeighbors
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import (  # noqa: E402
+    RESULTS,
+    ensure_dirs,
+    feature_columns,
+    feature_family,
+    load_discovery,
+    load_published_features,
+    load_validation,
+    patient_number,
+    write_json,
+)
+
+TARGET_SPECIFICITY = 0.95
+
+
+def adversarial_auc(df: pd.DataFrame, features: list[str], by_class: str | None = None) -> float:
+    sub = df if by_class is None else df[df["Class"] == by_class]
+    y = (sub["Cohort"] == "test").astype(int).to_numpy()
+    if len(np.unique(y)) < 2:
+        return float("nan")
+    clf = make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000, C=0.01))
+    cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=1)
+    return float(cross_val_score(clf, sub[features].to_numpy(), y, cv=cv, scoring="roc_auc", n_jobs=-1).mean())
+
+
+def standardised_mean_difference(a: pd.Series, b: pd.Series) -> pd.Series:
+    denominator = np.sqrt((a.var(ddof=1) + b.var(ddof=1)) / 2.0)
+    return (a.mean() - b.mean()) / denominator.replace(0, np.nan)
+
+
+def rounded_signatures(df: pd.DataFrame, features: list[str], decimals: int = 6) -> list[str]:
+    rounded = np.round(df[features].to_numpy(dtype=float), decimals)
+    return [hashlib.sha1(row.tobytes()).hexdigest() for row in rounded]
+
+
+def max_sample_similarity(a: np.ndarray, b: np.ndarray) -> float:
+    """Maximum cosine similarity between sample vectors after feature z-scoring."""
+    combined = np.vstack([a, b])
+    mean = combined.mean(axis=0)
+    std = combined.std(axis=0)
+    std[std == 0] = 1.0
+    az = (a - mean) / std
+    bz = (b - mean) / std
+    az /= np.linalg.norm(az, axis=1, keepdims=True)
+    bz /= np.linalg.norm(bz, axis=1, keepdims=True)
+    return float(np.max(az @ bz.T))
+
+
+def knn_adversarial_test(
+    df: pd.DataFrame,
+    features: list[str],
+    k: int = 10,
+    n_permutations: int = 2000,
+    seed: int = 2025,
+) -> dict:
+    """Permutation test for the "random split, then renumber" hypothesis.
+
+    If the cohort labels were assigned at random and only the IDs were later
+    sorted, the two cohorts would be exchangeable in feature space.  We score
+    each sample by the fraction of its k nearest neighbours that are in the
+    test cohort, compute the AUC, and compare it with the null distribution
+    obtained by shuffling cohort labels within each class.
+    """
+    X = StandardScaler().fit_transform(df[features].to_numpy(dtype=float))
+    cohort = (df["Cohort"] == "test").to_numpy(dtype=int)
+    classes = df["Class"].to_numpy()
+    neighbours = NearestNeighbors(n_neighbors=k + 1).fit(X).kneighbors(X, return_distance=False)[:, 1:]
+
+    def score(labels: np.ndarray) -> np.ndarray:
+        return (labels[neighbours] == 1).mean(axis=1)
+
+    observed_auc = float(roc_auc_score(cohort, score(cohort)))
+    observed_same_cohort = float((cohort[neighbours] == cohort[:, None]).mean())
+    rng = np.random.default_rng(seed)
+    null = []
+    null_same = []
+    for _ in range(n_permutations):
+        permuted = cohort.copy()
+        for cls in np.unique(classes):
+            idx = np.where(classes == cls)[0]
+            permuted[idx] = rng.permutation(permuted[idx])
+        null.append(roc_auc_score(permuted, score(permuted)))
+        null_same.append((permuted[neighbours] == permuted[:, None]).mean())
+    null = np.asarray(null)
+    null_same = np.asarray(null_same)
+    return {
+        "k": k,
+        "n_permutations": n_permutations,
+        "observed_auc": observed_auc,
+        "observed_same_cohort_fraction": observed_same_cohort,
+        "null_same_cohort_fraction_mean": float(null_same.mean()),
+        "null_same_cohort_fraction_sd": float(null_same.std(ddof=1)),
+        "null_mean": float(null.mean()),
+        "null_sd": float(null.std(ddof=1)),
+        "null_95th": float(np.percentile(null, 95)),
+        "null_max": float(null.max()),
+        "empirical_p": float((np.sum(null >= observed_auc) + 1) / (n_permutations + 1)),
+    }
+
+
+def markdown_summary(report: dict) -> str:
+    lines = ["# Processed-data audit", ""]
+    lines.append("Generated by `pixi run audit`.")
+    lines.append("")
+    lines.append("## Cohort counts")
+    lines.append("")
+    lines.append("```text")
+    lines.append(report["cohort_crosstab"])
+    lines.append("```")
+    lines.append("")
+    lines.append("## Checks")
+    lines.append("")
+    for key, value in report["checks"].items():
+        lines.append(f"- **{key}**: {value}")
+    lines.append("")
+    lines.append("## Feature families")
+    lines.append("")
+    lines.append("| Family | Columns |")
+    lines.append("|---|---:|")
+    for family, count in report["feature_families"].items():
+        lines.append(f"| {family} | {count} |")
+    lines.append("")
+    lines.append("## Train/test split")
+    lines.append("")
+    knn = report["split"]["knn_adversarial"]
+    lines.append(f"- Overall adversarial-validation AUC: **{report['split']['adversarial_auc_overall']:.3f}**")
+    lines.append(f"- Within-class adversarial AUC: {report['split']['adversarial_auc_within_class']}")
+    lines.append(f"- Features with |standardised mean difference| > 0.5: "
+                 f"**{report['split']['features_smd_gt_0_5']} / {report['split']['n_features']}**")
+    lines.append("")
+    lines.append("### Random-split permutation test")
+    lines.append("")
+    lines.append(
+        "If the authors randomly split the samples and only later numbered them by "
+        "cohort/class, the two cohorts should be exchangeable in feature space. "
+        "A k-nearest-neighbour adversarial score tests that:"
+    )
+    lines.append("")
+    lines.append(f"- observed k-NN adversarial AUC (k={knn['k']}): **{knn['observed_auc']:.3f}**")
+    lines.append(f"- random-split null: {knn['null_mean']:.3f} ± {knn['null_sd']:.3f} "
+                 f"(95th {knn['null_95th']:.3f}, max {knn['null_max']:.3f} over "
+                 f"{knn['n_permutations']} permutations)")
+    lines.append(f"- observed same-cohort neighbour fraction: **{knn['observed_same_cohort_fraction']:.3f}**")
+    lines.append(f"- null same-cohort neighbour fraction: {knn['null_same_cohort_fraction_mean']:.3f} ± "
+                 f"{knn['null_same_cohort_fraction_sd']:.3f}")
+    lines.append(f"- empirical p-value: **{knn['empirical_p']:.4f}**")
+    lines.append("")
+    lines.append("Patient-ID ranges per class:")
+    lines.append("")
+    lines.append("```text")
+    lines.append(report["split"]["id_ranges"])
+    lines.append("```")
+    lines.append("")
+    lines.append("## Published 439-feature list")
+    lines.append("")
+    lines.append(f"- Features: **{report['published_features']['count']}**")
+    lines.append(f"- Missing from discovery: **{report['published_features']['missing_discovery']}**")
+    lines.append(f"- Missing from validation: **{report['published_features']['missing_validation']}**")
+    lines.append(f"- Family composition: {report['published_features']['families']}")
+    lines.append("")
+    overlap = report["overlap"]
+    lines.append("## Sample overlap")
+    lines.append("")
+    lines.append(f"- Train/test patient-ID overlap: **{overlap['train_test_id_overlap']}**")
+    lines.append(f"- Train/test duplicate feature signatures: **{overlap['train_test_duplicate_signatures']}**")
+    lines.append(f"- Maximum train/test sample similarity: **{overlap['train_test_max_sample_similarity']:.3f}**")
+    lines.append("")
+    lines.append("Discovery-vs-validation duplicate signatures:")
+    lines.append("")
+    if overlap["discovery_validation_duplicate_pairs"]:
+        lines.append("| Discovery | Discovery class | Discovery cohort | Validation | Validation class |")
+        lines.append("|---|---|---|---|---|")
+        for pair in overlap["discovery_validation_duplicate_pairs"]:
+            lines.append(
+                f"| {pair['discovery']} | {pair['discovery_class']} | {pair['discovery_cohort']} "
+                f"| {pair['validation']} | {pair['validation_class']} |"
+            )
+    else:
+        lines.append("None.")
+    lines.append("")
+    lines.append(overlap["id_note"])
+    lines.append("")
+    lines.append("## Notes")
+    lines.append("")
+    for note in report["notes"]:
+        lines.append(f"- {note}")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def main() -> None:
+    ensure_dirs()
+    discovery = load_discovery()
+    validation = load_validation()
+    features = feature_columns(discovery)
+    published = load_published_features()
+
+    checks: dict[str, object] = {}
+    checks["discovery_shape"] = f"{discovery.shape[0]} samples x {discovery.shape[1]} columns"
+    checks["validation_shape"] = f"{validation.shape[0]} samples x {validation.shape[1]} columns"
+    checks["missing_values_discovery"] = int(discovery[features].isna().sum().sum())
+    checks["missing_values_validation"] = int(validation[features].isna().sum().sum())
+    checks["duplicate_patient_ids_discovery"] = int(discovery["Patient ID"].duplicated().sum())
+    checks["duplicate_patient_ids_validation"] = int(validation["Patient"].duplicated().sum())
+    checks["exact_duplicate_feature_rows"] = int(discovery[features].duplicated().sum())
+    checks["label_consistent_with_class"] = bool(
+        discovery.groupby("Class")["Label"].nunique().eq(1).all()
+        and validation.groupby("Class")["Label"].nunique().eq(1).all()
+    )
+    checks["class_labels_discovery"] = {str(k): int(v) for k, v in discovery["Class"].value_counts().items()}
+    checks["class_labels_validation"] = {str(k): int(v) for k, v in validation["Class"].value_counts().items()}
+    checks["features_in_discovery_only"] = len([c for c in features if c not in validation.columns])
+    checks["features_in_validation_only"] = len(
+        [c for c in feature_columns(validation) if c not in discovery.columns]
+    )
+    checks["discovery_label_mapping"] = {
+        str(k): int(v) for k, v in discovery.groupby("Class")["Label"].first().items()
+    }
+    checks["validation_label_mapping"] = {
+        str(k): int(v) for k, v in validation.groupby("Class")["Label"].first().items()
+    }
+
+    families = Counter(feature_family(c) for c in features)
+    feature_families = {k: int(v) for k, v in sorted(families.items())}
+
+    # Split construction -----------------------------------------------------
+    discovery = discovery.copy()
+    discovery["pid"] = patient_number(discovery["Patient ID"])
+    id_ranges = (
+        discovery.groupby(["Class", "Cohort"])["pid"].agg(["min", "max", "count"]).to_string()
+    )
+    block_split = bool(
+        discovery.groupby("Class")
+        .apply(lambda d: d.loc[d["Cohort"] == "train", "pid"].max() < d.loc[d["Cohort"] == "test", "pid"].min())
+        .all()
+    )
+
+    train = discovery[discovery["Cohort"] == "train"]
+    test = discovery[discovery["Cohort"] == "test"]
+    smd = standardised_mean_difference(train[features], test[features])
+    split = {
+        "block_split_within_each_class": block_split,
+        "overall_train_id_max": int(train["pid"].max()),
+        "overall_test_id_min": int(test["pid"].min()),
+        "adversarial_auc_overall": adversarial_auc(discovery, features),
+        "knn_adversarial": knn_adversarial_test(discovery, features),
+        "adversarial_auc_within_class": {
+            cls: adversarial_auc(discovery, features, by_class=cls)
+            for cls in ["BC", "Benign", "Healthy"]
+        },
+        "features_smd_gt_0_5": int((smd.abs() > 0.5).sum()),
+        "features_smd_gt_1_0": int((smd.abs() > 1.0).sum()),
+        "n_features": len(features),
+        "id_ranges": id_ranges,
+    }
+
+    # Published feature list -------------------------------------------------
+    pub_families = Counter(feature_family(c) for c in published)
+    published_report = {
+        "count": len(published),
+        "unique": len(set(published)),
+        "missing_discovery": len([c for c in published if c not in discovery.columns]),
+        "missing_validation": len([c for c in published if c not in validation.columns]),
+        "families": {k: int(v) for k, v in sorted(pub_families.items())},
+    }
+
+    # Sample overlap ---------------------------------------------------------
+    train_ids = set(train["Patient ID"])
+    test_ids = set(test["Patient ID"])
+    train_sig = set(rounded_signatures(train, features))
+    test_sig = set(rounded_signatures(test, features))
+    discovery_sig = rounded_signatures(discovery, features)
+    validation_sig = rounded_signatures(validation, features)
+    validation_lookup: dict[str, list[int]] = {}
+    for j, sig in enumerate(validation_sig):
+        validation_lookup.setdefault(sig, []).append(j)
+    duplicate_pairs = []
+    for i, sig in enumerate(discovery_sig):
+        for j in validation_lookup.get(sig, []):
+            duplicate_pairs.append(
+                {
+                    "discovery": str(discovery.iloc[i]["Patient ID"]),
+                    "discovery_class": str(discovery.iloc[i]["Class"]),
+                    "discovery_cohort": str(discovery.iloc[i]["Cohort"]),
+                    "validation": str(validation.iloc[j]["Patient"]),
+                    "validation_class": str(validation.iloc[j]["Class"]),
+                }
+            )
+    overlap = {
+        "train_test_id_overlap": len(train_ids & test_ids),
+        "train_test_duplicate_signatures": len(train_sig & test_sig),
+        "train_test_max_sample_similarity": max_sample_similarity(
+            train[features].to_numpy(dtype=float), test[features].to_numpy(dtype=float)
+        ),
+        "discovery_validation_duplicate_pairs": duplicate_pairs,
+        "id_note": (
+            "Validation IDs are local to the validation cohort and reuse numbers 1-119 "
+            "with zero-padding (e.g. 'Pt. 01'); discovery IDs are 'Pt. 1'. The numeric "
+            "overlap is a numbering collision, not evidence of shared patients. The "
+            "feature-signature test is the reliable check."
+        ),
+    }
+
+    # Univariate enrichment: selected features should look stronger than random
+    # features on both splits only if the selection generalises.  We report the
+    # median f-score for the selected set and for random sets of the same size.
+    rng = np.random.default_rng(1)
+    enrichment = {}
+    for name, frame in [("train", train), ("test", test)]:
+        f_selected, _ = f_classif(frame[published], frame["Label"])
+        random_medians = []
+        for _ in range(200):
+            sample = rng.choice(features, size=len(published), replace=False)
+            f_random, _ = f_classif(frame[list(sample)], frame["Label"])
+            random_medians.append(float(np.median(f_random)))
+        enrichment[name] = {
+            "selected_median_f": float(np.median(f_selected)),
+            "random_median_f_mean": float(np.mean(random_medians)),
+            "random_median_f_95pct": float(np.percentile(random_medians, 95)),
+        }
+
+    # Model file -------------------------------------------------------------
+    model_note = "model file not downloaded"
+    model_path = Path(__file__).resolve().parents[1] / "data" / "published_model_439ft.sav"
+    if model_path.exists():
+        try:
+            with model_path.open("rb") as handle:
+                pickle.load(handle)
+            model_note = (
+                "pickled model can be unpickled, but it was serialized with an older XGBoost; "
+                "the reproduction retrains from the CSV instead of relying on the pickle"
+            )
+        except Exception as exc:  # pragma: no cover - version dependent
+            model_note = f"pickled model does not load cleanly in this environment: {type(exc).__name__}"
+
+    notes = [
+        "The paper describes 450 targeted regions. The released tables contain 450 T_CNA columns "
+        "and 446 TMD columns; the audit reports this rather than silently imputing four regions.",
+        "The released discovery split is class-blocked: for every class, all training IDs come "
+        "before all test IDs. The paper states that participants were randomly divided, but the "
+        "features also separate train from test (adversarial AUC ~0.75), so the two sets are not "
+        "exchangeable. The ID pattern is consistent with a chronological/class-blocked split; even "
+        "if IDs were renumbered after a random assignment, the feature shift remains.",
+        "The Methods section says the validation cohort contained 43 benign and 76 BC participants, "
+        "but the released table and the Results section say 43 BC and 76 benign. The table is used here.",
+        "The published feature-selection script contains an `and` between two DataFrames, drops a "
+        "non-existent `SampleID` column, and filters `Bengin` instead of `Benign`; it cannot have "
+        "produced the released 439-feature list without manual repair.",
+        f"Published model: {model_note}.",
+        "The released CSVs contain no age, stage, subtype, BI-RADS or batch/site columns, so the "
+        "stage- and subtype-stratified figures cannot be reproduced from the processed data alone.",
+        "Two validation samples (Pt. 02 and Pt. 28) are exact feature-signature duplicates of "
+        "discovery test samples (Pt. 263 and Pt. 261). This is not train/test overlap, but it "
+        "means the external validation cohort is not perfectly independent; the manuscript "
+        "should clarify whether these are the same patients.",
+    ]
+
+    report = {
+        "checks": checks,
+        "feature_families": feature_families,
+        "cohort_crosstab": pd.crosstab(discovery["Cohort"], discovery["Class"], margins=True).to_string(),
+        "split": split,
+        "published_features": published_report,
+        "overlap": overlap,
+        "univariate_enrichment": enrichment,
+        "notes": notes,
+    }
+
+    write_json(RESULTS / "audit.json", report)
+    (RESULTS / "audit.md").write_text(markdown_summary(report))
+    print((RESULTS / "audit.md").read_text())
+
+
+if __name__ == "__main__":
+    main()
