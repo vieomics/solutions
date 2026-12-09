@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.0",
+  "report_type": "proband",
+  "language": "vi",
+  "sample": "No09",
+  "relative_of": "",
+  "panel": "Thalassemia",
+  "genome": "GRCh38",
+  "pipeline_version": "0.1.0",
+  "generated": "2026-12-08T19:16:47+00:00",
+  "specimen_type": "blood",
+  "tumor_purity": null,
+  "matched_normal": false,
+  "normal_sample": "",
+  "acmg_applicability": "germline",
+  "germline_confirmation_required": false,
+  "origin_policy": {
+    "min_vaf_snv": 0.3,
+    "min_vaf_indel": 0.2,
+    "note": "VAF thresholds are triage aids only. They do not establish germline or somatic origin. Low-VAF ClinVar P/LP variants remain indeterminate because LOH and tumour purity can lower a germline VAF."
+  },
+  "summary": {
+    "reported": 2,
+    "P": 0,
+    "LP": 0,
+    "VUS": 2,
+    "LB": 0,
+    "B": 0,
+    "likely_germline": 0,
+    "indeterminate": 0,
+    "likely_artifact": 0,
+    "clinvar_discordance": 1
+  },
+  "acmg_classification_version": "2026.1",
+  "summary_acmg_classification": {
+    "reported": 2,
+    "P": 0,
+    "LP": 1,
+    "VUS": 0,
+    "LB": 1,
+    "B": 0
+  },
+  "variants": [
+    {
+      "chrom": "11",
+      "pos": 5227003,
+      "ref": "C",
+      "alt": "T",
+      "gene": "HBB",
+      "transcript": "ENST00000335295",
+      "hgvs_c": "ENST00000335295.4:c.19G>A",
+      "hgvs_p": "ENSP00000333994.3:p.Glu7Lys",
+      "consequence": "missense_variant",
+      "impact": "MODERATE",
+      "exon": "1/3",
+      "biotype": "protein_coding",
+      "mane_select": "ENST00000335295.4",
+      "canonical": 1,
+      "phylop": "",
+      "spliceai_dsmax": "",
+      "acmg_class": "VUS",
+      "acmg_full": "UncertainSignificance",
+      "acmg_base": "UncertainSignificance",
+      "acmg_criteria": [
+        "PM5"
+      ],
+      "acmg_details": [
+        {
+          "code": "PM5",
+          "summary": "Different pathogenic missense at same residue 7 (other AA changes: M, V)",
+          "vi": "Cùng vị trí với biến thể gây bệnh khác"
+        }
+      ],
+      "caller_class": "LP",
+      "caller_full": "LikelyPathogenic",
+      "caller_rule_class": "LikelyPathogenic",
+      "caller_report_class": "LikelyPathogenic",
+      "caller_clinvar_class": "LikelyPathogenic",
+      "caller_version": "2026.1",
+      "caller_points": 6,
+      "caller_rule": "pathogenic point score 6-9",
+      "caller_flags": [
+        "NONCOMMERCIAL_EVIDENCE_REMOVED",
+        "NONCOMMERCIAL_EVIDENCE_REMOVED",
+        "COMMERCIAL_SAFE",
+        "GENERAL_ACMG",
+        "PP5_FROM_CLINVAR_STARS",
+        "CLINVAR_OVERRIDE"
+      ],
+      "caller_criteria": [
+        "PM5",
+        "PP5"
+      ],
+      "caller_details": [
+        {
+          "code": "PM5",
+          "summary": "Different pathogenic missense at same residue 7 (other AA changes: M, V)",
+          "vi": "Cùng vị trí với biến thể gây bệnh khác"
+        },
+        {
+          "code": "PP5",
+          "summary": "ClinVar LikelyPathogenic with 2 review star(s); PP5 strength Strong",
+          "vi": "Bằng chứng ClinVar gây bệnh theo số sao đánh giá"
+        }
+      ],
+      "caller_only_details": [
+        {
+          "code": "PP5",
+          "summary": "ClinVar LikelyPathogenic with 2 review star(s); PP5 strength Strong",
+          "vi": "Bằng chứng ClinVar gây bệnh theo số sao đánh giá"
+        }
+      ],
+      "clinvar": "Pathogenic/Likely_pathogenic",
+      "clinvar_id": "15126",
+      "clinvar_review": "criteria_provided,_multiple_submitters,_no_conflicts",
+      "clinvar_phenotypes": [
+        "Hereditary persistence of fetal hemoglobin",
+        "METHEMOGLOBINEMIA, BETA TYPE",
+        "Erythrocytosis, familial, 6",
+        "Malaria, susceptibility to",
+        "Hb SS disease",
+        "Beta-thalassemia HBB/LCRB",
+        "Heinz body anemia",
+        "Dominant beta-thalassemia",
+        "alpha Thalassemia",
+        "HBB-related disorder",
+        "Fetal hemoglobin quantitative trait locus 1",
+        "beta Thalassemia",
+        "HBB-related hemoglobinopathies",
+        "Inherited hemoglobinopathy",
+        "Inborn genetic diseases",
+        "Sickle cell-hemoglobin C disease",
+        "HEMOGLOBIN C",
+        "Malaria, resistance to"
+      ],
+      "clingen_phenotypes": [
+        "beta-thalassemia HBB/LCRB (ClinGen Definitive/AR, MONDO:0013517)",
+        "hemoglobin M disease (ClinGen Definitive/AD, MONDO:0018023)",
+        "obsolete sickle cell disease and related diseases (ClinGen Definitive/AR, MONDO:0017146)",
+        "unstable hemoglobin disease (ClinGen Definitive/AD, MONDO:0020459)",
+        "dominant beta-thalassemia (ClinGen Definitive/AD, MONDO:0011381)",
+        "erythrocytosis, familial, 6 (ClinGen Definitive/AD, MONDO:0054801)"
+      ],
+      "gnomad_constraint": {
+        "loeuf": 1.964,
+        "misZ": 0.78,
+        "pLI": 0.0,
+        "synZ": -1.41
+      },
+      "gnomad_af": "0.0004215",
+      "gnomad_ac": 615,
+      "gnomad_an": 1458696,
+      "gnomad_faf95": 0.000393,
+      "gnomad_filter": "",
+      "gt": "0/1",
+      "zygosity": "Dị hợp",
+      "depth": "595",
+      "alt_depth": 236,
+      "vaf": "0.424",
+      "gq": "45",
+      "present": true,
+      "status_vi": "Phát hiện",
+      "clinvar_discordance": true
+    },
+    {
+      "chrom": "11",
+      "pos": 5225469,
+      "ref": "A",
+      "alt": "T",
+      "gene": "HBB",
+      "transcript": "ENST00000335295",
+      "hgvs_c": "ENST00000335295.4:c.*129T>A",
+      "hgvs_p": "",
+      "consequence": "3_prime_UTR_variant",
+      "impact": "MODIFIER",
+      "exon": "3/3",
+      "biotype": "protein_coding",
+      "mane_select": "ENST00000335295.4",
+      "canonical": 1,
+      "phylop": "",
+      "spliceai_dsmax": "",
+      "acmg_class": "VUS",
+      "acmg_full": "UncertainSignificance",
+      "acmg_base": "UncertainSignificance",
+      "acmg_criteria": [
+        "PM2_Supporting",
+        "BS1"
+      ],
+      "acmg_details": [
+        {
+          "code": "PM2_Supporting",
+          "summary": "Rare in gnomAD (AF=0.000098, threshold=0.000100, inheritance=gene_override)",
+          "vi": "Hiếm hoặc không có trong quần thể"
+        },
+        {
+          "code": "BS1",
+          "summary": "filtering AF (95% CI lower bound, max across ancestry groups) (0.001474) exceeds expected for disorder (threshold=0.0010)",
+          "vi": "Tần suất cao hơn dự kiến cho bệnh"
+        }
+      ],
+      "caller_class": "LB",
+      "caller_full": "LikelyBenign",
+      "caller_rule_class": "LikelyBenign",
+      "caller_report_class": "LikelyBenign",
+      "caller_clinvar_class": "UncertainSignificance",
+      "caller_version": "2026.1",
+      "caller_points": 1,
+      "caller_rule": "benign point score 4-7",
+      "caller_flags": [
+        "NONCOMMERCIAL_EVIDENCE_REMOVED",
+        "NONCOMMERCIAL_EVIDENCE_REMOVED",
+        "COMMERCIAL_SAFE",
+        "GENERAL_ACMG",
+        "CLINVAR_LOW_REVIEW"
+      ],
+      "caller_criteria": [
+        "PM2_Supporting",
+        "BS1"
+      ],
+      "caller_details": [
+        {
+          "code": "PM2_Supporting",
+          "summary": "Rare in gnomAD (AF=0.000098, threshold=0.000100, inheritance=gene_override)",
+          "vi": "Hiếm hoặc không có trong quần thể"
+        },
+        {
+          "code": "BS1",
+          "summary": "filtering AF (95% CI lower bound, max across ancestry groups) (0.001474) exceeds expected for disorder (threshold=0.0010)",
+          "vi": "Tần suất cao hơn dự kiến cho bệnh"
+        }
+      ],
+      "caller_only_details": [],
+      "clinvar": "Uncertain_significance",
+      "clinvar_id": "801181",
+      "clinvar_review": "criteria_provided,_multiple_submitters,_no_conflicts",
+      "clinvar_phenotypes": [
+        "Malaria, susceptibility to",
+        "METHEMOGLOBINEMIA, BETA TYPE",
+        "Dominant beta-thalassemia",
+        "Heinz body anemia",
+        "Hereditary persistence of fetal hemoglobin",
+        "Beta-thalassemia HBB/LCRB",
+        "Hb SS disease",
+        "Erythrocytosis, familial, 6"
+      ],
+      "clingen_phenotypes": [
+        "beta-thalassemia HBB/LCRB (ClinGen Definitive/AR, MONDO:0013517)",
+        "hemoglobin M disease (ClinGen Definitive/AD, MONDO:0018023)",
+        "obsolete sickle cell disease and related diseases (ClinGen Definitive/AR, MONDO:0017146)",
+        "unstable hemoglobin disease (ClinGen Definitive/AD, MONDO:0020459)",
+        "dominant beta-thalassemia (ClinGen Definitive/AD, MONDO:0011381)",
+        "erythrocytosis, familial, 6 (ClinGen Definitive/AD, MONDO:0054801)"
+      ],
+      "gnomad_constraint": {
+        "loeuf": 1.964,
+        "misZ": 0.78,
+        "pLI": 0.0,
+        "synZ": -1.41
+      },
+      "gnomad_af": "9.85e-05",
+      "gnomad_ac": 72,
+      "gnomad_an": 727672,
+      "gnomad_faf95": 8e-05,
+      "gnomad_filter": "",
+      "gt": "0/1",
+      "zygosity": "Dị hợp",
+      "depth": "600",
+      "alt_depth": 300,
+      "vaf": "0.505",
+      "gq": "23",
+      "present": true,
+      "status_vi": "Phát hiện",
+      "clinvar_discordance": false
+    }
+  ]
+}
