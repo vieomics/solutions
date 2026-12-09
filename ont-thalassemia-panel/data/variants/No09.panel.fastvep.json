@@ -1,0 +1,4861 @@
+[
+{
+  "allele_string": "A/T",
+  "end": 5225469,
+  "genes": {
+    "HBB": {
+      "clinvar_protein": {
+        "benignIndexed": true,
+        "proteinVariants": [
+          {
+            "altAa": "I",
+            "n": 3,
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "n": 2,
+            "pos": 3,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "A",
+            "pos": 6,
+            "refAa": "P",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "A",
+            "pos": 7,
+            "refAa": "E",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "K",
+            "pos": 7,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 7,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 7,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 8,
+            "refAa": "E",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "E",
+            "pos": 9,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "C",
+            "pos": 10,
+            "refAa": "S",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "S",
+            "pos": 20,
+            "refAa": "N",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 21,
+            "refAa": "V",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 22,
+            "refAa": "D",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "F",
+            "pos": 24,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 27,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 27,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 27,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 28,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 28,
+            "refAa": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 28,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 28,
+            "refAa": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 29,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 29,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 29,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 30,
+            "refAa": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 33,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 33,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "F",
+            "pos": 35,
+            "refAa": "V",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "C",
+            "pos": 36,
+            "refAa": "Y",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 37,
+            "refAa": "P",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "I",
+            "pos": 43,
+            "refAa": "F",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 43,
+            "refAa": "F",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 43,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 43,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 44,
+            "refAa": "E",
+            "sig": "Benign"
+          },
+          {
+            "altAa": "C",
+            "pos": 46,
+            "refAa": "F",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 54,
+            "refAa": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 57,
+            "refAa": "G",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "E",
+            "pos": 61,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 64,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 64,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 64,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 67,
+            "refAa": "K",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "E",
+            "pos": 68,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 68,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "F",
+            "pos": 69,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 69,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 69,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 78,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "Y",
+            "pos": 80,
+            "refAa": "D",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "M",
+            "pos": 83,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "n": 2,
+            "pos": 83,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 83,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 86,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "I",
+            "pos": 88,
+            "refAa": "T",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 88,
+            "refAa": "T",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 89,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 89,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 90,
+            "refAa": "S",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 90,
+            "refAa": "S",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 91,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 92,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 93,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "n": 3,
+            "pos": 93,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 93,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 95,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 97,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 98,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 98,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "n": 3,
+            "pos": 98,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 99,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "A",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 101,
+            "refAa": "P",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 102,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 102,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 102,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 102,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 103,
+            "refAa": "N",
+            "sig": "Benign"
+          },
+          {
+            "altAa": "L",
+            "pos": 104,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 105,
+            "refAa": "R",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 107,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 107,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 107,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 108,
+            "refAa": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "K",
+            "n": 2,
+            "pos": 109,
+            "refAa": "N",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 110,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 110,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 111,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 113,
+            "refAa": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 115,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 115,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 116,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 116,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 117,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "N",
+            "pos": 121,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "K",
+            "pos": 122,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 122,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 125,
+            "refAa": "P",
+            "sig": "Benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 128,
+            "refAa": "Q",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 128,
+            "refAa": "Q",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 132,
+            "refAa": "Q",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 133,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "E",
+            "pos": 135,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 140,
+            "refAa": "N",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "T",
+            "pos": 141,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 141,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 144,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 144,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 144,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "N",
+            "pos": 145,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "C",
+            "pos": 146,
+            "refAa": "Y",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 146,
+            "refAa": "Y",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 146,
+            "refAa": "Y",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 147,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 147,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 147,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "E",
+            "pos": 148,
+            "refAa": "*",
+            "sig": "Likely_pathogenic"
+          }
+        ],
+        "spliceAssembly": "GRCh38",
+        "spliceIndexed": true,
+        "splicePositions": [
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 5225388,
+            "ref": "TTCTTTATGTTTTAAATGCACTGACCTCCCACATTCCCTTTTTAGTAAAATATTCAGAAATAATTTAAATACATCATTGCAATGAAAATAAATGTTTTTTATTAGGCAGAATCCAGATGCTCAAGGCCCTTCATAATATCCCCCAGTTTAGTAGTTGGACTTAGGGAACAAAGGAACCTTTAATAGAAATTGGACAGCAAGAAAGCGAGCTTAGTGATACTTGTGGGCCAGGGCATTAGCCACACCAGCCACCACTTTCTGATAGGCAGCCTGCACTGGTGGGGTGAATTCTTTGCCAAAGTGATGGGCCAGCACACAGACCAGCACGTTGCCCAGGAGCTGTGGGAGGAAGATAAGAGGTATGAACATGATTAGCAAAAGGGCCTAGCTTGGACTCAGAATAATCCAGCCTTATCCCAACCATAAAATAAAAGCAGAATGGTAGCTGGATTGTAGCTGCTATTAGCAATATGAAACCTCTTACATCAGTTACAATTTATATGCAGAAATATTTATATGCAGAGATATTGCTATTGCCTTAACCCAGAAATTATCACTGTTATTCTTTAGAATGGTGCAAAGAGGCATGATACATTGTATCATTATTGCCCTGAAAGAAA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 5225465,
+            "ref": "TGCAATGAAAATAAATGTTTTTTATTAGGCAGAATCCAGATGCTCAAGGCCCTTCATAATATCCCCCAGTTTAGTAGTTGGACTTAGGGAACAAAGGAACCTTTAATAGAAATTGGACAGCAAGAAAGCGAGCTTAGTGATACTTGTGGGCCAGGGCATTAGCCACACCAGCCACCACTTTCTGATAGGCAGCCTGCACTGGTGGGGTGAATTCTTTGCCAAAGTGATGGGCCAGCACACAGACCAGCACGTTGCCCAGGAGCTGTGGGAGGAAGATAAGAGGTATGAACATGATTAGCAAAAGGGCCTAGCTTGGACTCAGAATAATCCAGCCTTATCCCAACCATAAAATAAAAGCAGAATGGTAGCTGGATTGTAGCTGCTATTAGCAATATGAAACCTCTTACATCA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5225726,
+            "ref": "GC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": -1,
+            "pos": 5225727,
+            "ref": "C",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5225727,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 5225727,
+            "ref": "C",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -2,
+            "pos": 5225728,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -2,
+            "pos": 5225728,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": 2,
+            "pos": 5226574,
+            "ref": "CA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "AGAGAACGT",
+            "off": 1,
+            "pos": 5226575,
+            "ref": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": 2,
+            "pos": 5226575,
+            "ref": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 2,
+            "pos": 5226575,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 5226575,
+            "ref": "AC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 5226576,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 1,
+            "pos": 5226576,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": 1,
+            "pos": 5226576,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 5226790,
+            "ref": "CACCAGCAGCCTAAGGGTGGGAAAATAGACCAATAGGCAGAGA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5226795,
+            "ref": "GCAGCCTAAGGGTGGGAAAATAGACC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 5226796,
+            "ref": "CAGCCTAAGGGTGGGAAAATAGACCA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "TAATCTGAGGGTAGGAAAACAGCCCAAGGGACAGT",
+            "off": -1,
+            "pos": 5226796,
+            "ref": "CAGCCTAAGGGTGGGAAAATAGACCAATAGGCAGAGA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5226798,
+            "ref": "GCCTAAGGGTGGGAAAATAGACCAATAGGCAGAGAGAGTCAGTGCCTATCAGAAACCCAAGAGTCTTCTCTGTCTCCACATGCCCAGTTTCTATTGGTCTCCTTAAACCTGTCTTGTAACCTTGATACCAA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 5226799,
+            "ref": "CCTAAGGGTGGGAAAATA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5226800,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 5226800,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -2,
+            "pos": 5226801,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -2,
+            "pos": 5226801,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 5226902,
+            "ref": "AAACCTGTCTTGTAACCTTGATACCAACCTGCCCAGGGCCTCACC",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": 2,
+            "pos": 5226928,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 2,
+            "pos": 5226928,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": 2,
+            "pos": 5226928,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 5226929,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 1,
+            "pos": 5226929,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": 1,
+            "pos": 5226929,
+            "ref": "C",
+            "sig": "Pathogenic"
+          }
+        ]
+      },
+      "gnomad_genes": {
+        "loeuf": 1.964,
+        "misZ": 0.78,
+        "pLI": 0.0,
+        "synZ": -1.41
+      },
+      "omim": {
+        "mimNumber": 0,
+        "phenotypes": [
+          "beta-thalassemia HBB/LCRB (ClinGen Definitive/AR, MONDO:0013517)",
+          "hemoglobin M disease (ClinGen Definitive/AD, MONDO:0018023)",
+          "obsolete sickle cell disease and related diseases (ClinGen Definitive/AR, MONDO:0017146)",
+          "unstable hemoglobin disease (ClinGen Definitive/AD, MONDO:0020459)",
+          "dominant beta-thalassemia (ClinGen Definitive/AD, MONDO:0011381)",
+          "erythrocytosis, familial, 6 (ClinGen Definitive/AD, MONDO:0054801)"
+        ]
+      }
+    }
+  },
+  "id": null,
+  "most_severe_consequence": "3_prime_UTR_variant",
+  "seq_region_name": "chr11",
+  "start": 5225469,
+  "strand": 1,
+  "transcript_consequences": [
+    {
+      "acmg": {
+        "classification": "UncertainSignificance",
+        "counts": {
+          "benign_standalone": 0,
+          "benign_strong": 1,
+          "benign_supporting": 0,
+          "pathogenic_moderate": 0,
+          "pathogenic_strong": 0,
+          "pathogenic_supporting": 1,
+          "pathogenic_very_strong": 0
+        },
+        "criteria": [
+          {
+            "code": "PVS1",
+            "default_strength": "VeryStrong",
+            "details": {
+              "null_kind": "none"
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "VeryStrong",
+            "summary": "Not a null variant (nonsense/frameshift/canonical splice/start-lost/whole-gene deletion)"
+          },
+          {
+            "code": "PS1",
+            "default_strength": "Strong",
+            "details": {
+              "is_canonical_splice": false,
+              "is_missense": false
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Not a missense or canonical splice variant"
+          },
+          {
+            "code": "PS2",
+            "default_strength": "Strong",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires trio VCF with --proband/--mother/--father sample names to assess de novo status"
+          },
+          {
+            "code": "PS3",
+            "default_strength": "Strong",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires curated functional study evidence (in vitro/in vivo assays) — supply one with --functional-evidence"
+          },
+          {
+            "code": "PS4",
+            "default_strength": "Strong",
+            "details": {
+              "svi_note": "PS4 requires case-control statistics; ClinVar review stars are not a valid proxy. Disabled by default; opt in via config.use_clinvar_stars_as_ps4_proxy"
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "PS4 requires case-control statistics; not automatable from variant-level data"
+          },
+          {
+            "code": "PM2_Supporting",
+            "default_strength": "Moderate",
+            "details": {
+              "af_threshold": 0.0001,
+              "gnomad_allAc": 72,
+              "gnomad_allAf": 0.0000985,
+              "inheritance_basis": "gene_override",
+              "is_dominant": true,
+              "is_recessive": true
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": true,
+            "strength": "Supporting",
+            "summary": "Rare in gnomAD (AF=0.000098, threshold=0.000100, inheritance=gene_override)"
+          },
+          {
+            "code": "PM3",
+            "default_strength": "Moderate",
+            "details": {
+              "is_recessive_gene": true,
+              "proband_het": false,
+              "proband_hom_alt": false
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Proband genotype not available; PM3 requires trio VCF for compound-het analysis"
+          },
+          {
+            "code": "PM4",
+            "default_strength": "Moderate",
+            "details": {},
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Not a protein length-changing variant"
+          },
+          {
+            "code": "PM5",
+            "default_strength": "Moderate",
+            "details": {},
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Not a missense variant"
+          },
+          {
+            "code": "PM6",
+            "default_strength": "Moderate",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Requires trio VCF with at least one parent to assess assumed de novo status"
+          },
+          {
+            "code": "PP1",
+            "default_strength": "Supporting",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Requires multi-generation pedigree with affection status to assess co-segregation"
+          },
+          {
+            "code": "PP3",
+            "default_strength": "Supporting",
+            "details": {
+              "evidence_lines": [],
+              "is_missense": false,
+              "pp3_source": "none"
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "PP3 requires REVEL (missense) or SpliceAI; neither available"
+          },
+          {
+            "code": "BA1",
+            "default_strength": "Standalone",
+            "details": {
+              "af_statistic": "filtering AF (95% CI lower bound, max across ancestry groups)",
+              "af_threshold": 0.005,
+              "max_pop_af": 0.001474,
+              "max_pop_point_af": 0.0018285,
+              "population_afs": {
+                "afr": 0.0,
+                "all": 0.0000985,
+                "amr": 0.000025,
+                "asj": 0.0,
+                "eas": 0.0018285,
+                "fin": 0.0,
+                "nfe": 0.0,
+                "sas": 0.0
+              }
+            },
+            "direction": "Benign",
+            "evaluated": true,
+            "met": false,
+            "strength": "Standalone",
+            "summary": "filtering AF (95% CI lower bound, max across ancestry groups)=1.474e-3 does not exceed the 5.00e-3 threshold"
+          },
+          {
+            "code": "BS1",
+            "default_strength": "Strong",
+            "details": {
+              "af_statistic": "filtering AF (95% CI lower bound, max across ancestry groups)",
+              "af_threshold": 0.001,
+              "gnomad_allAf": 0.0000985,
+              "gnomad_max_pop_af": 0.001474
+            },
+            "direction": "Benign",
+            "evaluated": true,
+            "met": true,
+            "strength": "Strong",
+            "summary": "filtering AF (95% CI lower bound, max across ancestry groups) (0.001474) exceeds expected for disorder (threshold=0.0010)"
+          },
+          {
+            "code": "BS3",
+            "default_strength": "Strong",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires curated functional study evidence showing no damaging effect — supply one with --functional-evidence"
+          },
+          {
+            "code": "BS4",
+            "default_strength": "Strong",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires multi-generation pedigree with affection status to assess lack of segregation"
+          },
+          {
+            "code": "BP2",
+            "default_strength": "Supporting",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "No companion variants available for in-trans/in-cis analysis"
+          },
+          {
+            "code": "BP3",
+            "default_strength": "Supporting",
+            "details": {
+              "is_inframe_indel": false
+            },
+            "direction": "Benign",
+            "evaluated": true,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Not an in-frame insertion or deletion"
+          },
+          {
+            "code": "BP4",
+            "default_strength": "Supporting",
+            "details": {
+              "bp4_source": "none",
+              "evidence_lines": [],
+              "is_missense": false
+            },
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "BP4 requires REVEL (missense) or SpliceAI; neither available"
+          },
+          {
+            "code": "BP5",
+            "default_strength": "Supporting",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Requires case-level knowledge of other confirmed pathogenic variants explaining the phenotype"
+          }
+        ],
+        "per_disorder": [
+          {
+            "classification": "UncertainSignificance",
+            "counts": {
+              "benign_standalone": 0,
+              "benign_strong": 1,
+              "benign_supporting": 0,
+              "pathogenic_moderate": 0,
+              "pathogenic_strong": 0,
+              "pathogenic_supporting": 1,
+              "pathogenic_very_strong": 0
+            },
+            "criteria": [
+              {
+                "code": "PVS1",
+                "default_strength": "VeryStrong",
+                "details": {
+                  "null_kind": "none"
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "VeryStrong",
+                "summary": "Not a null variant (nonsense/frameshift/canonical splice/start-lost/whole-gene deletion)"
+              },
+              {
+                "code": "PS1",
+                "default_strength": "Strong",
+                "details": {
+                  "is_canonical_splice": false,
+                  "is_missense": false
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Not a missense or canonical splice variant"
+              },
+              {
+                "code": "PS2",
+                "default_strength": "Strong",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires trio VCF with --proband/--mother/--father sample names to assess de novo status"
+              },
+              {
+                "code": "PS3",
+                "default_strength": "Strong",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires curated functional study evidence (in vitro/in vivo assays) — supply one with --functional-evidence"
+              },
+              {
+                "code": "PS4",
+                "default_strength": "Strong",
+                "details": {
+                  "svi_note": "PS4 requires case-control statistics; ClinVar review stars are not a valid proxy. Disabled by default; opt in via config.use_clinvar_stars_as_ps4_proxy"
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "PS4 requires case-control statistics; not automatable from variant-level data"
+              },
+              {
+                "code": "PM2_Supporting",
+                "default_strength": "Moderate",
+                "details": {
+                  "af_threshold": 0.0001,
+                  "gnomad_allAc": 72,
+                  "gnomad_allAf": 0.0000985,
+                  "inheritance_basis": "gene_override",
+                  "is_dominant": true,
+                  "is_recessive": false
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": true,
+                "strength": "Supporting",
+                "summary": "Rare in gnomAD (AF=0.000098, threshold=0.000100, inheritance=gene_override)"
+              },
+              {
+                "code": "PM3",
+                "default_strength": "Moderate",
+                "details": {
+                  "is_recessive_gene": false
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Gene does not have autosomal recessive inheritance (PM3 requires recessive disorder)"
+              },
+              {
+                "code": "PM4",
+                "default_strength": "Moderate",
+                "details": {},
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Not a protein length-changing variant"
+              },
+              {
+                "code": "PM5",
+                "default_strength": "Moderate",
+                "details": {},
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Not a missense variant"
+              },
+              {
+                "code": "PM6",
+                "default_strength": "Moderate",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Requires trio VCF with at least one parent to assess assumed de novo status"
+              },
+              {
+                "code": "PP1",
+                "default_strength": "Supporting",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Requires multi-generation pedigree with affection status to assess co-segregation"
+              },
+              {
+                "code": "PP3",
+                "default_strength": "Supporting",
+                "details": {
+                  "evidence_lines": [],
+                  "is_missense": false,
+                  "pp3_source": "none"
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "PP3 requires REVEL (missense) or SpliceAI; neither available"
+              },
+              {
+                "code": "BA1",
+                "default_strength": "Standalone",
+                "details": {
+                  "af_statistic": "filtering AF (95% CI lower bound, max across ancestry groups)",
+                  "af_threshold": 0.005,
+                  "max_pop_af": 0.001474,
+                  "max_pop_point_af": 0.0018285,
+                  "population_afs": {
+                    "afr": 0.0,
+                    "all": 0.0000985,
+                    "amr": 0.000025,
+                    "asj": 0.0,
+                    "eas": 0.0018285,
+                    "fin": 0.0,
+                    "nfe": 0.0,
+                    "sas": 0.0
+                  }
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Standalone",
+                "summary": "filtering AF (95% CI lower bound, max across ancestry groups)=1.474e-3 does not exceed the 5.00e-3 threshold"
+              },
+              {
+                "code": "BS1",
+                "default_strength": "Strong",
+                "details": {
+                  "af_statistic": "filtering AF (95% CI lower bound, max across ancestry groups)",
+                  "af_threshold": 0.001,
+                  "gnomad_allAf": 0.0000985,
+                  "gnomad_max_pop_af": 0.001474
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": true,
+                "strength": "Strong",
+                "summary": "filtering AF (95% CI lower bound, max across ancestry groups) (0.001474) exceeds expected for disorder (threshold=0.0010)"
+              },
+              {
+                "code": "BS3",
+                "default_strength": "Strong",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires curated functional study evidence showing no damaging effect — supply one with --functional-evidence"
+              },
+              {
+                "code": "BS4",
+                "default_strength": "Strong",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires multi-generation pedigree with affection status to assess lack of segregation"
+              },
+              {
+                "code": "BP2",
+                "default_strength": "Supporting",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "No companion variants available for in-trans/in-cis analysis"
+              },
+              {
+                "code": "BP3",
+                "default_strength": "Supporting",
+                "details": {
+                  "is_inframe_indel": false
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Not an in-frame insertion or deletion"
+              },
+              {
+                "code": "BP4",
+                "default_strength": "Supporting",
+                "details": {
+                  "bp4_source": "none",
+                  "evidence_lines": [],
+                  "is_missense": false
+                },
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "BP4 requires REVEL (missense) or SpliceAI; neither available"
+              },
+              {
+                "code": "BP5",
+                "default_strength": "Supporting",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Requires case-level knowledge of other confirmed pathogenic variants explaining the phenotype"
+              }
+            ],
+            "disorders": [
+              {
+                "label": "hemoglobin M disease",
+                "mondo": "MONDO:0018023",
+                "validity": "Definitive"
+              },
+              {
+                "label": "unstable hemoglobin disease",
+                "mondo": "MONDO:0020459",
+                "validity": "Definitive"
+              },
+              {
+                "label": "dominant beta-thalassemia",
+                "mondo": "MONDO:0011381",
+                "validity": "Definitive"
+              },
+              {
+                "label": "erythrocytosis, familial, 6",
+                "mondo": "MONDO:0054801",
+                "validity": "Definitive"
+              }
+            ],
+            "inheritance": "AD",
+            "shorthand": "VUS"
+          },
+          {
+            "classification": "UncertainSignificance",
+            "counts": {
+              "benign_standalone": 0,
+              "benign_strong": 1,
+              "benign_supporting": 0,
+              "pathogenic_moderate": 0,
+              "pathogenic_strong": 0,
+              "pathogenic_supporting": 1,
+              "pathogenic_very_strong": 0
+            },
+            "criteria": [
+              {
+                "code": "PVS1",
+                "default_strength": "VeryStrong",
+                "details": {
+                  "null_kind": "none"
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "VeryStrong",
+                "summary": "Not a null variant (nonsense/frameshift/canonical splice/start-lost/whole-gene deletion)"
+              },
+              {
+                "code": "PS1",
+                "default_strength": "Strong",
+                "details": {
+                  "is_canonical_splice": false,
+                  "is_missense": false
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Not a missense or canonical splice variant"
+              },
+              {
+                "code": "PS2",
+                "default_strength": "Strong",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires trio VCF with --proband/--mother/--father sample names to assess de novo status"
+              },
+              {
+                "code": "PS3",
+                "default_strength": "Strong",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires curated functional study evidence (in vitro/in vivo assays) — supply one with --functional-evidence"
+              },
+              {
+                "code": "PS4",
+                "default_strength": "Strong",
+                "details": {
+                  "svi_note": "PS4 requires case-control statistics; ClinVar review stars are not a valid proxy. Disabled by default; opt in via config.use_clinvar_stars_as_ps4_proxy"
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "PS4 requires case-control statistics; not automatable from variant-level data"
+              },
+              {
+                "code": "PM2_Supporting",
+                "default_strength": "Moderate",
+                "details": {
+                  "af_threshold": 0.0001,
+                  "gnomad_allAc": 72,
+                  "gnomad_allAf": 0.0000985,
+                  "inheritance_basis": "gene_override",
+                  "is_dominant": false,
+                  "is_recessive": true
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": true,
+                "strength": "Supporting",
+                "summary": "Rare in gnomAD (AF=0.000098, threshold=0.000100, inheritance=gene_override)"
+              },
+              {
+                "code": "PM3",
+                "default_strength": "Moderate",
+                "details": {
+                  "is_recessive_gene": true,
+                  "proband_het": false,
+                  "proband_hom_alt": false
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Proband genotype not available; PM3 requires trio VCF for compound-het analysis"
+              },
+              {
+                "code": "PM4",
+                "default_strength": "Moderate",
+                "details": {},
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Not a protein length-changing variant"
+              },
+              {
+                "code": "PM5",
+                "default_strength": "Moderate",
+                "details": {},
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Not a missense variant"
+              },
+              {
+                "code": "PM6",
+                "default_strength": "Moderate",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Requires trio VCF with at least one parent to assess assumed de novo status"
+              },
+              {
+                "code": "PP1",
+                "default_strength": "Supporting",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Requires multi-generation pedigree with affection status to assess co-segregation"
+              },
+              {
+                "code": "PP3",
+                "default_strength": "Supporting",
+                "details": {
+                  "evidence_lines": [],
+                  "is_missense": false,
+                  "pp3_source": "none"
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "PP3 requires REVEL (missense) or SpliceAI; neither available"
+              },
+              {
+                "code": "BA1",
+                "default_strength": "Standalone",
+                "details": {
+                  "af_statistic": "filtering AF (95% CI lower bound, max across ancestry groups)",
+                  "af_threshold": 0.005,
+                  "max_pop_af": 0.001474,
+                  "max_pop_point_af": 0.0018285,
+                  "population_afs": {
+                    "afr": 0.0,
+                    "all": 0.0000985,
+                    "amr": 0.000025,
+                    "asj": 0.0,
+                    "eas": 0.0018285,
+                    "fin": 0.0,
+                    "nfe": 0.0,
+                    "sas": 0.0
+                  }
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Standalone",
+                "summary": "filtering AF (95% CI lower bound, max across ancestry groups)=1.474e-3 does not exceed the 5.00e-3 threshold"
+              },
+              {
+                "code": "BS1",
+                "default_strength": "Strong",
+                "details": {
+                  "af_statistic": "filtering AF (95% CI lower bound, max across ancestry groups)",
+                  "af_threshold": 0.001,
+                  "gnomad_allAf": 0.0000985,
+                  "gnomad_max_pop_af": 0.001474
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": true,
+                "strength": "Strong",
+                "summary": "filtering AF (95% CI lower bound, max across ancestry groups) (0.001474) exceeds expected for disorder (threshold=0.0010)"
+              },
+              {
+                "code": "BS3",
+                "default_strength": "Strong",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires curated functional study evidence showing no damaging effect — supply one with --functional-evidence"
+              },
+              {
+                "code": "BS4",
+                "default_strength": "Strong",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires multi-generation pedigree with affection status to assess lack of segregation"
+              },
+              {
+                "code": "BP2",
+                "default_strength": "Supporting",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "No companion variants available for in-trans/in-cis analysis"
+              },
+              {
+                "code": "BP3",
+                "default_strength": "Supporting",
+                "details": {
+                  "is_inframe_indel": false
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Not an in-frame insertion or deletion"
+              },
+              {
+                "code": "BP4",
+                "default_strength": "Supporting",
+                "details": {
+                  "bp4_source": "none",
+                  "evidence_lines": [],
+                  "is_missense": false
+                },
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "BP4 requires REVEL (missense) or SpliceAI; neither available"
+              },
+              {
+                "code": "BP5",
+                "default_strength": "Supporting",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Requires case-level knowledge of other confirmed pathogenic variants explaining the phenotype"
+              }
+            ],
+            "disorders": [
+              {
+                "label": "beta-thalassemia HBB/LCRB",
+                "mondo": "MONDO:0013517",
+                "validity": "Definitive"
+              },
+              {
+                "label": "obsolete sickle cell disease and related diseases",
+                "mondo": "MONDO:0017146",
+                "validity": "Definitive"
+              }
+            ],
+            "inheritance": "AR",
+            "shorthand": "VUS"
+          }
+        ],
+        "shorthand": "VUS"
+      },
+      "biotype": "protein_coding",
+      "canonical": 1,
+      "ccds": "CCDS7753.1",
+      "cdna_end": 623,
+      "cdna_start": 623,
+      "clinvar": {
+        "afTgp": 0.0006,
+        "phenotypes": [
+          "Malaria,_susceptibility_to",
+          "METHEMOGLOBINEMIA,_BETA_TYPE",
+          "Dominant_beta-thalassemia",
+          "Heinz_body_anemia",
+          "Hereditary_persistence_of_fetal_hemoglobin",
+          "Beta-thalassemia_HBB/LCRB",
+          "Hb_SS_disease",
+          "Erythrocytosis,_familial,_6"
+        ],
+        "reviewStatus": "criteria_provided,_multiple_submitters,_no_conflicts",
+        "significance": [
+          "Uncertain_significance"
+        ],
+        "soAccession": "SO:0001483",
+        "variantClass": "single_nucleotide_variant"
+      },
+      "consequence_terms": [
+        "3_prime_UTR_variant"
+      ],
+      "exon": "3/3",
+      "gencode_primary": 1,
+      "gene_id": "ENSG00000244734",
+      "gene_symbol": "HBB",
+      "gnomad": {
+        "afrAf": 0,
+        "allAc": 72,
+        "allAcXY": 34,
+        "allAf": 0.0000985,
+        "allAn": 727672,
+        "allAnXY": 387800,
+        "allHc": 0,
+        "amrAf": 0.000025,
+        "asjAf": 0,
+        "easAf": 0.0018285,
+        "faf95": 0.00008,
+        "faf95Max": 0.001474,
+        "filterAc0": false,
+        "filterInbreeding": false,
+        "filterVqsr": false,
+        "finAf": 0,
+        "lcr": false,
+        "midAf": 0,
+        "nfeAf": 0,
+        "nonPar": false,
+        "remainingAf": 0.000138,
+        "sasAf": 0,
+        "segdup": false
+      },
+      "hgvsc": "ENST00000335295.4:c.*129T>A",
+      "hgvsg": "chr11:g.5225469A>T",
+      "impact": "MODIFIER",
+      "mane_select": "ENST00000335295.4",
+      "protein_id": "ENSP00000333994",
+      "strand": -1,
+      "transcript_id": "ENST00000335295",
+      "tsl": 1,
+      "variant_allele": "T"
+    }
+  ],
+  "variant_type": "Snv"
+},
+{
+  "allele_string": "C/T",
+  "end": 5227003,
+  "genes": {
+    "HBB": {
+      "clinvar_protein": {
+        "benignIndexed": true,
+        "proteinVariants": [
+          {
+            "altAa": "I",
+            "n": 3,
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "n": 2,
+            "pos": 3,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "A",
+            "pos": 6,
+            "refAa": "P",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "A",
+            "pos": 7,
+            "refAa": "E",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "K",
+            "pos": 7,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 7,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 7,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 8,
+            "refAa": "E",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "E",
+            "pos": 9,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "C",
+            "pos": 10,
+            "refAa": "S",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "S",
+            "pos": 20,
+            "refAa": "N",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 21,
+            "refAa": "V",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 22,
+            "refAa": "D",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "F",
+            "pos": 24,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 27,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 27,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 27,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 28,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 28,
+            "refAa": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 28,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 28,
+            "refAa": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 29,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 29,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 29,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 30,
+            "refAa": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 31,
+            "refAa": "R",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 33,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 33,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "F",
+            "pos": 35,
+            "refAa": "V",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "C",
+            "pos": 36,
+            "refAa": "Y",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 37,
+            "refAa": "P",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "I",
+            "pos": 43,
+            "refAa": "F",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 43,
+            "refAa": "F",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 43,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 43,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 44,
+            "refAa": "E",
+            "sig": "Benign"
+          },
+          {
+            "altAa": "C",
+            "pos": 46,
+            "refAa": "F",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 54,
+            "refAa": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 57,
+            "refAa": "G",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "E",
+            "pos": 61,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 64,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 64,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 64,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 67,
+            "refAa": "K",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "E",
+            "pos": 68,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 68,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "F",
+            "pos": 69,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 69,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 69,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 78,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "Y",
+            "pos": 80,
+            "refAa": "D",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "M",
+            "pos": 83,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "n": 2,
+            "pos": 83,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 83,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 86,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "I",
+            "pos": 88,
+            "refAa": "T",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 88,
+            "refAa": "T",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 89,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 89,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 90,
+            "refAa": "S",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 90,
+            "refAa": "S",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 91,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 92,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 93,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "n": 3,
+            "pos": 93,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 93,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 95,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 97,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 98,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 98,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "n": 3,
+            "pos": 98,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 99,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "A",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 100,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 101,
+            "refAa": "P",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 102,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 102,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 102,
+            "refAa": "E",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 102,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 103,
+            "refAa": "N",
+            "sig": "Benign"
+          },
+          {
+            "altAa": "L",
+            "pos": 104,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 105,
+            "refAa": "R",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 107,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 107,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 107,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 108,
+            "refAa": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "K",
+            "n": 2,
+            "pos": 109,
+            "refAa": "N",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 110,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 110,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 111,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 113,
+            "refAa": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "M",
+            "pos": 115,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 115,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 116,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 116,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 117,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "N",
+            "pos": 121,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "K",
+            "pos": 122,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 122,
+            "refAa": "E",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 125,
+            "refAa": "P",
+            "sig": "Benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 128,
+            "refAa": "Q",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 128,
+            "refAa": "Q",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 132,
+            "refAa": "Q",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 133,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "E",
+            "pos": 135,
+            "refAa": "V",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 140,
+            "refAa": "N",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "T",
+            "pos": 141,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 141,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 144,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 144,
+            "refAa": "H",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 144,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "N",
+            "pos": 145,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "C",
+            "pos": 146,
+            "refAa": "Y",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 146,
+            "refAa": "Y",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 146,
+            "refAa": "Y",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 147,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 147,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 147,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "E",
+            "pos": 148,
+            "refAa": "*",
+            "sig": "Likely_pathogenic"
+          }
+        ],
+        "spliceAssembly": "GRCh38",
+        "spliceIndexed": true,
+        "splicePositions": [
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 5225388,
+            "ref": "TTCTTTATGTTTTAAATGCACTGACCTCCCACATTCCCTTTTTAGTAAAATATTCAGAAATAATTTAAATACATCATTGCAATGAAAATAAATGTTTTTTATTAGGCAGAATCCAGATGCTCAAGGCCCTTCATAATATCCCCCAGTTTAGTAGTTGGACTTAGGGAACAAAGGAACCTTTAATAGAAATTGGACAGCAAGAAAGCGAGCTTAGTGATACTTGTGGGCCAGGGCATTAGCCACACCAGCCACCACTTTCTGATAGGCAGCCTGCACTGGTGGGGTGAATTCTTTGCCAAAGTGATGGGCCAGCACACAGACCAGCACGTTGCCCAGGAGCTGTGGGAGGAAGATAAGAGGTATGAACATGATTAGCAAAAGGGCCTAGCTTGGACTCAGAATAATCCAGCCTTATCCCAACCATAAAATAAAAGCAGAATGGTAGCTGGATTGTAGCTGCTATTAGCAATATGAAACCTCTTACATCAGTTACAATTTATATGCAGAAATATTTATATGCAGAGATATTGCTATTGCCTTAACCCAGAAATTATCACTGTTATTCTTTAGAATGGTGCAAAGAGGCATGATACATTGTATCATTATTGCCCTGAAAGAAA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 5225465,
+            "ref": "TGCAATGAAAATAAATGTTTTTTATTAGGCAGAATCCAGATGCTCAAGGCCCTTCATAATATCCCCCAGTTTAGTAGTTGGACTTAGGGAACAAAGGAACCTTTAATAGAAATTGGACAGCAAGAAAGCGAGCTTAGTGATACTTGTGGGCCAGGGCATTAGCCACACCAGCCACCACTTTCTGATAGGCAGCCTGCACTGGTGGGGTGAATTCTTTGCCAAAGTGATGGGCCAGCACACAGACCAGCACGTTGCCCAGGAGCTGTGGGAGGAAGATAAGAGGTATGAACATGATTAGCAAAAGGGCCTAGCTTGGACTCAGAATAATCCAGCCTTATCCCAACCATAAAATAAAAGCAGAATGGTAGCTGGATTGTAGCTGCTATTAGCAATATGAAACCTCTTACATCA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5225726,
+            "ref": "GC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": -1,
+            "pos": 5225727,
+            "ref": "C",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5225727,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 5225727,
+            "ref": "C",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -2,
+            "pos": 5225728,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -2,
+            "pos": 5225728,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": 2,
+            "pos": 5226574,
+            "ref": "CA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "AGAGAACGT",
+            "off": 1,
+            "pos": 5226575,
+            "ref": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": 2,
+            "pos": 5226575,
+            "ref": "A",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 2,
+            "pos": 5226575,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 5226575,
+            "ref": "AC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 5226576,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 1,
+            "pos": 5226576,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": 1,
+            "pos": 5226576,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 5226790,
+            "ref": "CACCAGCAGCCTAAGGGTGGGAAAATAGACCAATAGGCAGAGA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5226795,
+            "ref": "GCAGCCTAAGGGTGGGAAAATAGACC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 5226796,
+            "ref": "CAGCCTAAGGGTGGGAAAATAGACCA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "TAATCTGAGGGTAGGAAAACAGCCCAAGGGACAGT",
+            "off": -1,
+            "pos": 5226796,
+            "ref": "CAGCCTAAGGGTGGGAAAATAGACCAATAGGCAGAGA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5226798,
+            "ref": "GCCTAAGGGTGGGAAAATAGACCAATAGGCAGAGAGAGTCAGTGCCTATCAGAAACCCAAGAGTCTTCTCTGTCTCCACATGCCCAGTTTCTATTGGTCTCCTTAAACCTGTCTTGTAACCTTGATACCAA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 5226799,
+            "ref": "CCTAAGGGTGGGAAAATA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 5226800,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 5226800,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -2,
+            "pos": 5226801,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -2,
+            "pos": 5226801,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 5226902,
+            "ref": "AAACCTGTCTTGTAACCTTGATACCAACCTGCCCAGGGCCTCACC",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": 2,
+            "pos": 5226928,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 2,
+            "pos": 5226928,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": 2,
+            "pos": 5226928,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 5226929,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 1,
+            "pos": 5226929,
+            "ref": "C",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": 1,
+            "pos": 5226929,
+            "ref": "C",
+            "sig": "Pathogenic"
+          }
+        ]
+      },
+      "gnomad_genes": {
+        "loeuf": 1.964,
+        "misZ": 0.78,
+        "pLI": 0.0,
+        "synZ": -1.41
+      },
+      "omim": {
+        "mimNumber": 0,
+        "phenotypes": [
+          "beta-thalassemia HBB/LCRB (ClinGen Definitive/AR, MONDO:0013517)",
+          "hemoglobin M disease (ClinGen Definitive/AD, MONDO:0018023)",
+          "obsolete sickle cell disease and related diseases (ClinGen Definitive/AR, MONDO:0017146)",
+          "unstable hemoglobin disease (ClinGen Definitive/AD, MONDO:0020459)",
+          "dominant beta-thalassemia (ClinGen Definitive/AD, MONDO:0011381)",
+          "erythrocytosis, familial, 6 (ClinGen Definitive/AD, MONDO:0054801)"
+        ]
+      }
+    }
+  },
+  "id": null,
+  "most_severe_consequence": "missense_variant",
+  "seq_region_name": "chr11",
+  "start": 5227003,
+  "strand": 1,
+  "transcript_consequences": [
+    {
+      "acmg": {
+        "classification": "UncertainSignificance",
+        "counts": {
+          "benign_standalone": 0,
+          "benign_strong": 0,
+          "benign_supporting": 0,
+          "pathogenic_moderate": 1,
+          "pathogenic_strong": 0,
+          "pathogenic_supporting": 0,
+          "pathogenic_very_strong": 0
+        },
+        "criteria": [
+          {
+            "code": "PVS1",
+            "default_strength": "VeryStrong",
+            "details": {
+              "null_kind": "none"
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "VeryStrong",
+            "summary": "Not a null variant (nonsense/frameshift/canonical splice/start-lost/whole-gene deletion)"
+          },
+          {
+            "code": "PS1",
+            "default_strength": "Strong",
+            "details": {
+              "alt_aa": "K",
+              "is_canonical_splice": false,
+              "is_missense": true,
+              "matching_pathogenic_count": 1,
+              "protein_position": 7,
+              "ps1_path": "missense_aa_match",
+              "ref_aa": "E",
+              "required_matches": 2,
+              "self_excluded_from_count": true
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Strong",
+            "summary": "No independently-established pathogenic ClinVar variant with the same AA change at position 7 (1 match(es), 2 required; this variant's own ClinVar record does not count toward PS1)"
+          },
+          {
+            "code": "PS2",
+            "default_strength": "Strong",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires trio VCF with --proband/--mother/--father sample names to assess de novo status"
+          },
+          {
+            "code": "PS3",
+            "default_strength": "Strong",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires curated functional study evidence (in vitro/in vivo assays) — supply one with --functional-evidence"
+          },
+          {
+            "code": "PS4",
+            "default_strength": "Strong",
+            "details": {
+              "svi_note": "PS4 requires case-control statistics; ClinVar review stars are not a valid proxy. Disabled by default; opt in via config.use_clinvar_stars_as_ps4_proxy"
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "PS4 requires case-control statistics; not automatable from variant-level data"
+          },
+          {
+            "code": "PM2_Supporting",
+            "default_strength": "Moderate",
+            "details": {
+              "af_threshold": 0.0001,
+              "gnomad_allAc": 615,
+              "gnomad_allAf": 0.0004215,
+              "inheritance_basis": "gene_override",
+              "is_dominant": true,
+              "is_recessive": true
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Not rare enough in gnomAD (AF=0.000421, threshold=0.000100, inheritance=gene_override)"
+          },
+          {
+            "code": "PM3",
+            "default_strength": "Moderate",
+            "details": {
+              "is_recessive_gene": true,
+              "proband_het": false,
+              "proband_hom_alt": false
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Proband genotype not available; PM3 requires trio VCF for compound-het analysis"
+          },
+          {
+            "code": "PM4",
+            "default_strength": "Moderate",
+            "details": {},
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Not a protein length-changing variant"
+          },
+          {
+            "code": "PM5",
+            "default_strength": "Moderate",
+            "details": {
+              "alt_aa": "K",
+              "different_aa_pathogenic_count": 2,
+              "other_pathogenic_aas": [
+                "M",
+                "V"
+              ],
+              "protein_position": 7
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": true,
+            "strength": "Moderate",
+            "summary": "Different pathogenic missense at same residue 7 (other AA changes: M, V)"
+          },
+          {
+            "code": "PM6",
+            "default_strength": "Moderate",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Requires trio VCF with at least one parent to assess assumed de novo status"
+          },
+          {
+            "code": "PP1",
+            "default_strength": "Supporting",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Requires multi-generation pedigree with affection status to assess co-segregation"
+          },
+          {
+            "code": "PP3",
+            "default_strength": "Supporting",
+            "details": {
+              "evidence_lines": [],
+              "is_missense": true,
+              "pp3_source": "none"
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Insufficient computational prediction data available"
+          },
+          {
+            "code": "BA1",
+            "default_strength": "Standalone",
+            "details": {
+              "af_threshold": 0.005,
+              "exception_gene": "HBB",
+              "exception_hgvs_c": "c.19G>A",
+              "exception_match": true,
+              "exception_reason": "VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG)"
+            },
+            "direction": "Benign",
+            "evaluated": true,
+            "met": false,
+            "strength": "Standalone",
+            "summary": "HBB c.19G>A is on the curated frequency-exception list, so BA1 cannot fire (VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG))"
+          },
+          {
+            "code": "BS1",
+            "default_strength": "Strong",
+            "details": {
+              "af_threshold": 0.001,
+              "exception_gene": "HBB",
+              "exception_hgvs_c": "c.19G>A",
+              "exception_match": true,
+              "exception_reason": "VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG)"
+            },
+            "direction": "Benign",
+            "evaluated": true,
+            "met": false,
+            "strength": "Strong",
+            "summary": "HBB c.19G>A is on the curated frequency-exception list, so BS1 cannot fire (VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG))"
+          },
+          {
+            "code": "BS3",
+            "default_strength": "Strong",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires curated functional study evidence showing no damaging effect — supply one with --functional-evidence"
+          },
+          {
+            "code": "BS4",
+            "default_strength": "Strong",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires multi-generation pedigree with affection status to assess lack of segregation"
+          },
+          {
+            "code": "BP2",
+            "default_strength": "Supporting",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "No companion variants available for in-trans/in-cis analysis"
+          },
+          {
+            "code": "BP3",
+            "default_strength": "Supporting",
+            "details": {
+              "is_inframe_indel": false
+            },
+            "direction": "Benign",
+            "evaluated": true,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Not an in-frame insertion or deletion"
+          },
+          {
+            "code": "BP4",
+            "default_strength": "Supporting",
+            "details": {
+              "bp4_source": "none",
+              "evidence_lines": [],
+              "is_missense": true,
+              "splice_skipped_reason": "BP4 splice does not apply to a missense variant outside a splice region; computational benign evidence for missense comes from REVEL only (Walker 2023 / Pejaver 2022)"
+            },
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Insufficient computational prediction data"
+          },
+          {
+            "code": "BP5",
+            "default_strength": "Supporting",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Requires case-level knowledge of other confirmed pathogenic variants explaining the phenotype"
+          }
+        ],
+        "per_disorder": [
+          {
+            "classification": "UncertainSignificance",
+            "counts": {
+              "benign_standalone": 0,
+              "benign_strong": 0,
+              "benign_supporting": 0,
+              "pathogenic_moderate": 1,
+              "pathogenic_strong": 0,
+              "pathogenic_supporting": 0,
+              "pathogenic_very_strong": 0
+            },
+            "criteria": [
+              {
+                "code": "PVS1",
+                "default_strength": "VeryStrong",
+                "details": {
+                  "null_kind": "none"
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "VeryStrong",
+                "summary": "Not a null variant (nonsense/frameshift/canonical splice/start-lost/whole-gene deletion)"
+              },
+              {
+                "code": "PS1",
+                "default_strength": "Strong",
+                "details": {
+                  "alt_aa": "K",
+                  "is_canonical_splice": false,
+                  "is_missense": true,
+                  "matching_pathogenic_count": 1,
+                  "protein_position": 7,
+                  "ps1_path": "missense_aa_match",
+                  "ref_aa": "E",
+                  "required_matches": 2,
+                  "self_excluded_from_count": true
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Strong",
+                "summary": "No independently-established pathogenic ClinVar variant with the same AA change at position 7 (1 match(es), 2 required; this variant's own ClinVar record does not count toward PS1)"
+              },
+              {
+                "code": "PS2",
+                "default_strength": "Strong",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires trio VCF with --proband/--mother/--father sample names to assess de novo status"
+              },
+              {
+                "code": "PS3",
+                "default_strength": "Strong",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires curated functional study evidence (in vitro/in vivo assays) — supply one with --functional-evidence"
+              },
+              {
+                "code": "PS4",
+                "default_strength": "Strong",
+                "details": {
+                  "svi_note": "PS4 requires case-control statistics; ClinVar review stars are not a valid proxy. Disabled by default; opt in via config.use_clinvar_stars_as_ps4_proxy"
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "PS4 requires case-control statistics; not automatable from variant-level data"
+              },
+              {
+                "code": "PM2_Supporting",
+                "default_strength": "Moderate",
+                "details": {
+                  "af_threshold": 0.0001,
+                  "gnomad_allAc": 615,
+                  "gnomad_allAf": 0.0004215,
+                  "inheritance_basis": "gene_override",
+                  "is_dominant": true,
+                  "is_recessive": false
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Not rare enough in gnomAD (AF=0.000421, threshold=0.000100, inheritance=gene_override)"
+              },
+              {
+                "code": "PM3",
+                "default_strength": "Moderate",
+                "details": {
+                  "is_recessive_gene": false
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Gene does not have autosomal recessive inheritance (PM3 requires recessive disorder)"
+              },
+              {
+                "code": "PM4",
+                "default_strength": "Moderate",
+                "details": {},
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Not a protein length-changing variant"
+              },
+              {
+                "code": "PM5",
+                "default_strength": "Moderate",
+                "details": {
+                  "alt_aa": "K",
+                  "different_aa_pathogenic_count": 2,
+                  "other_pathogenic_aas": [
+                    "M",
+                    "V"
+                  ],
+                  "protein_position": 7
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": true,
+                "strength": "Moderate",
+                "summary": "Different pathogenic missense at same residue 7 (other AA changes: M, V)"
+              },
+              {
+                "code": "PM6",
+                "default_strength": "Moderate",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Requires trio VCF with at least one parent to assess assumed de novo status"
+              },
+              {
+                "code": "PP1",
+                "default_strength": "Supporting",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Requires multi-generation pedigree with affection status to assess co-segregation"
+              },
+              {
+                "code": "PP3",
+                "default_strength": "Supporting",
+                "details": {
+                  "evidence_lines": [],
+                  "is_missense": true,
+                  "pp3_source": "none"
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Insufficient computational prediction data available"
+              },
+              {
+                "code": "BA1",
+                "default_strength": "Standalone",
+                "details": {
+                  "af_threshold": 0.005,
+                  "exception_gene": "HBB",
+                  "exception_hgvs_c": "c.19G>A",
+                  "exception_match": true,
+                  "exception_reason": "VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG)"
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Standalone",
+                "summary": "HBB c.19G>A is on the curated frequency-exception list, so BA1 cannot fire (VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG))"
+              },
+              {
+                "code": "BS1",
+                "default_strength": "Strong",
+                "details": {
+                  "af_threshold": 0.001,
+                  "exception_gene": "HBB",
+                  "exception_hgvs_c": "c.19G>A",
+                  "exception_match": true,
+                  "exception_reason": "VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG)"
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Strong",
+                "summary": "HBB c.19G>A is on the curated frequency-exception list, so BS1 cannot fire (VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG))"
+              },
+              {
+                "code": "BS3",
+                "default_strength": "Strong",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires curated functional study evidence showing no damaging effect — supply one with --functional-evidence"
+              },
+              {
+                "code": "BS4",
+                "default_strength": "Strong",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires multi-generation pedigree with affection status to assess lack of segregation"
+              },
+              {
+                "code": "BP2",
+                "default_strength": "Supporting",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "No companion variants available for in-trans/in-cis analysis"
+              },
+              {
+                "code": "BP3",
+                "default_strength": "Supporting",
+                "details": {
+                  "is_inframe_indel": false
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Not an in-frame insertion or deletion"
+              },
+              {
+                "code": "BP4",
+                "default_strength": "Supporting",
+                "details": {
+                  "bp4_source": "none",
+                  "evidence_lines": [],
+                  "is_missense": true,
+                  "splice_skipped_reason": "BP4 splice does not apply to a missense variant outside a splice region; computational benign evidence for missense comes from REVEL only (Walker 2023 / Pejaver 2022)"
+                },
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Insufficient computational prediction data"
+              },
+              {
+                "code": "BP5",
+                "default_strength": "Supporting",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Requires case-level knowledge of other confirmed pathogenic variants explaining the phenotype"
+              }
+            ],
+            "disorders": [
+              {
+                "label": "hemoglobin M disease",
+                "mondo": "MONDO:0018023",
+                "validity": "Definitive"
+              },
+              {
+                "label": "unstable hemoglobin disease",
+                "mondo": "MONDO:0020459",
+                "validity": "Definitive"
+              },
+              {
+                "label": "dominant beta-thalassemia",
+                "mondo": "MONDO:0011381",
+                "validity": "Definitive"
+              },
+              {
+                "label": "erythrocytosis, familial, 6",
+                "mondo": "MONDO:0054801",
+                "validity": "Definitive"
+              }
+            ],
+            "inheritance": "AD",
+            "shorthand": "VUS"
+          },
+          {
+            "classification": "UncertainSignificance",
+            "counts": {
+              "benign_standalone": 0,
+              "benign_strong": 0,
+              "benign_supporting": 0,
+              "pathogenic_moderate": 1,
+              "pathogenic_strong": 0,
+              "pathogenic_supporting": 0,
+              "pathogenic_very_strong": 0
+            },
+            "criteria": [
+              {
+                "code": "PVS1",
+                "default_strength": "VeryStrong",
+                "details": {
+                  "null_kind": "none"
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "VeryStrong",
+                "summary": "Not a null variant (nonsense/frameshift/canonical splice/start-lost/whole-gene deletion)"
+              },
+              {
+                "code": "PS1",
+                "default_strength": "Strong",
+                "details": {
+                  "alt_aa": "K",
+                  "is_canonical_splice": false,
+                  "is_missense": true,
+                  "matching_pathogenic_count": 1,
+                  "protein_position": 7,
+                  "ps1_path": "missense_aa_match",
+                  "ref_aa": "E",
+                  "required_matches": 2,
+                  "self_excluded_from_count": true
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Strong",
+                "summary": "No independently-established pathogenic ClinVar variant with the same AA change at position 7 (1 match(es), 2 required; this variant's own ClinVar record does not count toward PS1)"
+              },
+              {
+                "code": "PS2",
+                "default_strength": "Strong",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires trio VCF with --proband/--mother/--father sample names to assess de novo status"
+              },
+              {
+                "code": "PS3",
+                "default_strength": "Strong",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires curated functional study evidence (in vitro/in vivo assays) — supply one with --functional-evidence"
+              },
+              {
+                "code": "PS4",
+                "default_strength": "Strong",
+                "details": {
+                  "svi_note": "PS4 requires case-control statistics; ClinVar review stars are not a valid proxy. Disabled by default; opt in via config.use_clinvar_stars_as_ps4_proxy"
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "PS4 requires case-control statistics; not automatable from variant-level data"
+              },
+              {
+                "code": "PM2_Supporting",
+                "default_strength": "Moderate",
+                "details": {
+                  "af_threshold": 0.0001,
+                  "gnomad_allAc": 615,
+                  "gnomad_allAf": 0.0004215,
+                  "inheritance_basis": "gene_override",
+                  "is_dominant": false,
+                  "is_recessive": true
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Not rare enough in gnomAD (AF=0.000421, threshold=0.000100, inheritance=gene_override)"
+              },
+              {
+                "code": "PM3",
+                "default_strength": "Moderate",
+                "details": {
+                  "is_recessive_gene": true,
+                  "proband_het": false,
+                  "proband_hom_alt": false
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Proband genotype not available; PM3 requires trio VCF for compound-het analysis"
+              },
+              {
+                "code": "PM4",
+                "default_strength": "Moderate",
+                "details": {},
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Not a protein length-changing variant"
+              },
+              {
+                "code": "PM5",
+                "default_strength": "Moderate",
+                "details": {
+                  "alt_aa": "K",
+                  "different_aa_pathogenic_count": 2,
+                  "other_pathogenic_aas": [
+                    "M",
+                    "V"
+                  ],
+                  "protein_position": 7
+                },
+                "direction": "Pathogenic",
+                "evaluated": true,
+                "met": true,
+                "strength": "Moderate",
+                "summary": "Different pathogenic missense at same residue 7 (other AA changes: M, V)"
+              },
+              {
+                "code": "PM6",
+                "default_strength": "Moderate",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Moderate",
+                "summary": "Requires trio VCF with at least one parent to assess assumed de novo status"
+              },
+              {
+                "code": "PP1",
+                "default_strength": "Supporting",
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Requires multi-generation pedigree with affection status to assess co-segregation"
+              },
+              {
+                "code": "PP3",
+                "default_strength": "Supporting",
+                "details": {
+                  "evidence_lines": [],
+                  "is_missense": true,
+                  "pp3_source": "none"
+                },
+                "direction": "Pathogenic",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Insufficient computational prediction data available"
+              },
+              {
+                "code": "BA1",
+                "default_strength": "Standalone",
+                "details": {
+                  "af_threshold": 0.005,
+                  "exception_gene": "HBB",
+                  "exception_hgvs_c": "c.19G>A",
+                  "exception_match": true,
+                  "exception_reason": "VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG)"
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Standalone",
+                "summary": "HBB c.19G>A is on the curated frequency-exception list, so BA1 cannot fire (VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG))"
+              },
+              {
+                "code": "BS1",
+                "default_strength": "Strong",
+                "details": {
+                  "af_threshold": 0.001,
+                  "exception_gene": "HBB",
+                  "exception_hgvs_c": "c.19G>A",
+                  "exception_match": true,
+                  "exception_reason": "VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG)"
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Strong",
+                "summary": "HBB c.19G>A is on the curated frequency-exception list, so BS1 cannot fire (VCEP GN170 Appendix 4: Hb C (CD6 GAG>AAG))"
+              },
+              {
+                "code": "BS3",
+                "default_strength": "Strong",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires curated functional study evidence showing no damaging effect — supply one with --functional-evidence"
+              },
+              {
+                "code": "BS4",
+                "default_strength": "Strong",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Strong",
+                "summary": "Requires multi-generation pedigree with affection status to assess lack of segregation"
+              },
+              {
+                "code": "BP2",
+                "default_strength": "Supporting",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "No companion variants available for in-trans/in-cis analysis"
+              },
+              {
+                "code": "BP3",
+                "default_strength": "Supporting",
+                "details": {
+                  "is_inframe_indel": false
+                },
+                "direction": "Benign",
+                "evaluated": true,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Not an in-frame insertion or deletion"
+              },
+              {
+                "code": "BP4",
+                "default_strength": "Supporting",
+                "details": {
+                  "bp4_source": "none",
+                  "evidence_lines": [],
+                  "is_missense": true,
+                  "splice_skipped_reason": "BP4 splice does not apply to a missense variant outside a splice region; computational benign evidence for missense comes from REVEL only (Walker 2023 / Pejaver 2022)"
+                },
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Insufficient computational prediction data"
+              },
+              {
+                "code": "BP5",
+                "default_strength": "Supporting",
+                "direction": "Benign",
+                "evaluated": false,
+                "met": false,
+                "strength": "Supporting",
+                "summary": "Requires case-level knowledge of other confirmed pathogenic variants explaining the phenotype"
+              }
+            ],
+            "disorders": [
+              {
+                "label": "beta-thalassemia HBB/LCRB",
+                "mondo": "MONDO:0013517",
+                "validity": "Definitive"
+              },
+              {
+                "label": "obsolete sickle cell disease and related diseases",
+                "mondo": "MONDO:0017146",
+                "validity": "Definitive"
+              }
+            ],
+            "inheritance": "AR",
+            "shorthand": "VUS"
+          }
+        ],
+        "shorthand": "VUS"
+      },
+      "amino_acids": "E/K",
+      "biotype": "protein_coding",
+      "canonical": 1,
+      "ccds": "CCDS7753.1",
+      "cdna_end": 69,
+      "cdna_start": 69,
+      "cds_end": 19,
+      "cds_start": 19,
+      "clinvar": {
+        "afExac": 0.00123,
+        "afTgp": 0.00339,
+        "phenotypes": [
+          "Hereditary_persistence_of_fetal_hemoglobin",
+          "METHEMOGLOBINEMIA,_BETA_TYPE",
+          "Erythrocytosis,_familial,_6",
+          "Malaria,_susceptibility_to",
+          "Hb_SS_disease",
+          "Beta-thalassemia_HBB/LCRB",
+          "Heinz_body_anemia",
+          "Dominant_beta-thalassemia",
+          "alpha_Thalassemia",
+          "HBB-related_disorder",
+          "Fetal_hemoglobin_quantitative_trait_locus_1",
+          "beta_Thalassemia",
+          "HBB-related_hemoglobinopathies",
+          "Inherited_hemoglobinopathy",
+          "Inborn_genetic_diseases",
+          "Sickle_cell-hemoglobin_C_disease",
+          "HEMOGLOBIN_C",
+          "Malaria,_resistance_to"
+        ],
+        "reviewStatus": "criteria_provided,_multiple_submitters,_no_conflicts",
+        "significance": [
+          "Pathogenic/Likely_pathogenic"
+        ],
+        "soAccession": "SO:0001483",
+        "variantClass": "single_nucleotide_variant"
+      },
+      "codons": "Gag/Aag",
+      "consequence_terms": [
+        "missense_variant"
+      ],
+      "exon": "1/3",
+      "gencode_primary": 1,
+      "gene_id": "ENSG00000244734",
+      "gene_symbol": "HBB",
+      "gnomad": {
+        "afrAf": 0.015943,
+        "allAc": 615,
+        "allAcXY": 273,
+        "allAf": 0.0004215,
+        "allAn": 1458696,
+        "allAnXY": 725878,
+        "allHc": 6,
+        "amrAf": 0.0002455,
+        "asjAf": 0,
+        "easAf": 0,
+        "faf95": 0.000393,
+        "faf95Max": 0.014823,
+        "filterAc0": false,
+        "filterInbreeding": false,
+        "filterVqsr": false,
+        "finAf": 0,
+        "lcr": false,
+        "midAf": 0.000694,
+        "nfeAf": 0.0000115,
+        "nonPar": false,
+        "remainingAf": 0.0008955,
+        "sasAf": 0.0000115,
+        "segdup": false
+      },
+      "hgvsc": "ENST00000335295.4:c.19G>A",
+      "hgvsg": "chr11:g.5227003C>T",
+      "hgvsp": "ENSP00000333994.3:p.Glu7Lys",
+      "impact": "MODERATE",
+      "mane_select": "ENST00000335295.4",
+      "protein_end": 7,
+      "protein_id": "ENSP00000333994",
+      "protein_start": 7,
+      "strand": -1,
+      "transcript_id": "ENST00000335295",
+      "tsl": 1,
+      "variant_allele": "T"
+    }
+  ],
+  "variant_type": "Snv"
+},
+{
+  "allele_string": "G/C",
+  "end": 172870,
+  "genes": {
+    "HBA2": {
+      "clinvar_protein": {
+        "benignIndexed": true,
+        "proteinVariants": [
+          {
+            "altAa": "I",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 1,
+            "refAa": "M",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 3,
+            "refAa": "L",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "E",
+            "pos": 8,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "C",
+            "pos": 16,
+            "refAa": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 16,
+            "refAa": "G",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "E",
+            "pos": 20,
+            "refAa": "A",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "D",
+            "pos": 25,
+            "refAa": "Y",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 30,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "G",
+            "pos": 32,
+            "refAa": "R",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 32,
+            "refAa": "R",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "S",
+            "n": 2,
+            "pos": 32,
+            "refAa": "R",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "I",
+            "pos": 33,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 33,
+            "refAa": "M",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 36,
+            "refAa": "S",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "L",
+            "n": 2,
+            "pos": 44,
+            "refAa": "F",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "V",
+            "pos": 44,
+            "refAa": "F",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 48,
+            "refAa": "D",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 50,
+            "refAa": "S",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "D",
+            "pos": 51,
+            "refAa": "H",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "R",
+            "pos": 52,
+            "refAa": "G",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "R",
+            "pos": 55,
+            "refAa": "Q",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "Y",
+            "pos": 59,
+            "refAa": "H",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "D",
+            "pos": 60,
+            "refAa": "G",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 60,
+            "refAa": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 62,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "E",
+            "pos": 66,
+            "refAa": "A",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 67,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 69,
+            "refAa": "N",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "K",
+            "pos": 79,
+            "refAa": "N",
+            "sig": "Benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 81,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 81,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "F",
+            "pos": 82,
+            "refAa": "S",
+            "sig": "Benign"
+          },
+          {
+            "altAa": "G",
+            "pos": 89,
+            "refAa": "A",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "V",
+            "pos": 89,
+            "refAa": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "E",
+            "pos": 91,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "N",
+            "pos": 91,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 92,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 95,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 95,
+            "refAa": "D",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "N",
+            "pos": 100,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "R",
+            "pos": 103,
+            "refAa": "S",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "R",
+            "pos": 105,
+            "refAa": "C",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 105,
+            "refAa": "C",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 107,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 110,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 120,
+            "refAa": "P",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 125,
+            "refAa": "S",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 126,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 126,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "R",
+            "pos": 126,
+            "refAa": "L",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 127,
+            "refAa": "D",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "T",
+            "pos": 128,
+            "refAa": "K",
+            "sig": "Likely_benign"
+          },
+          {
+            "altAa": "P",
+            "pos": 130,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "P",
+            "pos": 137,
+            "refAa": "L",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "E",
+            "pos": 140,
+            "refAa": "K",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 141,
+            "refAa": "Y",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "E",
+            "pos": 143,
+            "refAa": "*",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "H",
+            "pos": 143,
+            "refAa": "*",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "K",
+            "pos": 143,
+            "refAa": "*",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "L",
+            "pos": 143,
+            "refAa": "*",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "Q",
+            "pos": 143,
+            "refAa": "*",
+            "sig": "Pathogenic"
+          },
+          {
+            "altAa": "S",
+            "pos": 143,
+            "refAa": "*",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "altAa": "Y",
+            "pos": 143,
+            "refAa": "*",
+            "sig": "Pathogenic"
+          }
+        ],
+        "spliceAssembly": "GRCh38",
+        "spliceIndexed": true,
+        "splicePositions": [
+          {
+            "alt": "T",
+            "off": 1,
+            "pos": 172990,
+            "ref": "TGCGGAGGCCCTGGAGAGGTGAGGCTCCCTCCCCTGCTCCGAC",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": 1,
+            "pos": 172993,
+            "ref": "GGAGGCCCTGGAGAGGT",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 2,
+            "pos": 173004,
+            "ref": "AGAGGT",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 173008,
+            "ref": "G",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": 1,
+            "pos": 173008,
+            "ref": "G",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": 2,
+            "pos": 173009,
+            "ref": "T",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": -1,
+            "pos": 173072,
+            "ref": "ACCGTCCTGGCCCCGGACCCAAACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGTTC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 173074,
+            "ref": "CGTCCTGGCCCCGGACCCAAACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGTTCCT",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 173075,
+            "ref": "GTCCTGGCCCCGGACCCAAACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGT",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 173081,
+            "ref": "GCCCCGGACCCAAACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGTTCCTGT",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 173081,
+            "ref": "GCCCCGGACCCAAACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGTTCCTGTCCTT",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 173081,
+            "ref": "GCCCCGGACCCAAACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGTTCCTGTCCTTC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -1,
+            "pos": 173087,
+            "ref": "GACCCAAACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGTTCCTGTCCTTCCCC",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 173089,
+            "ref": "CCCAAACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGTTCCTGTCCTTCCCCACCA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": -1,
+            "pos": 173094,
+            "ref": "ACCCCACCCCTCACTCTGCTTCTCCCCGCAGGATGTTCCTGTCCTT",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 173114,
+            "ref": "TCTCCCCGCAGGATGTTCCTGTCCTTCCCCACCACCAAGACCTA",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -2,
+            "pos": 173116,
+            "ref": "TCCCCGCA",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "GG",
+            "off": -1,
+            "pos": 173117,
+            "ref": "CCCCGCAGGATGTTCCTGTCCT",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 173117,
+            "ref": "CCCCGCAGGATGTTCCTGTCCTTCCCCACCACCAAGACCTACTT",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "G",
+            "off": -2,
+            "pos": 173123,
+            "ref": "A",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": -1,
+            "pos": 173124,
+            "ref": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 173124,
+            "ref": "G",
+            "sig": "Pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": 1,
+            "pos": 173330,
+            "ref": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "TACACCGCAGG",
+            "off": -1,
+            "pos": 173428,
+            "ref": "GGCGGCTGCGGGCCTGGGCCGCACTGACCCTCTTCTCTGCACAGCTCCTAAGCCACTGCCTGCTGGTGACCCTGGCCGCCCACCTCCCCGCC",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 173455,
+            "ref": "CCCTCTTCTCTGCACAGCTCCTAAGCCACTGCCTGCTGGTGACCCTGGCCGCCCACCTCCCCGCCGAGTTCACCCCTGCGGTGCACGCCTCCCTGGACAAGTTCCTGGCTTCTGTGAGCACCGTGCTGACCTCCAAATACCGTTAAGCTGGAGCCTCGGTAGCCGTTCCTCCTGCCCGCTGGGCCTCCCAACGGGCCCT",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "A",
+            "off": -1,
+            "pos": 173471,
+            "ref": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "C",
+            "off": -1,
+            "pos": 173471,
+            "ref": "G",
+            "sig": "Likely_pathogenic"
+          },
+          {
+            "alt": "T",
+            "off": -1,
+            "pos": 173471,
+            "ref": "G",
+            "sig": "Likely_pathogenic"
+          }
+        ]
+      },
+      "gnomad_genes": {
+        "loeuf": 1.915,
+        "misZ": 0.68,
+        "pLI": 0.0045,
+        "synZ": 1.43
+      },
+      "omim": {
+        "mimNumber": 0,
+        "phenotypes": [
+          "methemoglobinemia, alpha type (ClinGen Limited/AD, MONDO:0020835)",
+          "erythrocytosis, familial, 7 (ClinGen Limited/AD, MONDO:0054802)",
+          "unstable hemoglobin disease (ClinGen Limited/AD, MONDO:0020459)",
+          "HBA2-related alpha thalassemia spectrum (ClinGen Definitive/AR, MONDO:0100562)"
+        ]
+      }
+    }
+  },
+  "id": null,
+  "most_severe_consequence": "upstream_gene_variant",
+  "seq_region_name": "chr16",
+  "start": 172870,
+  "strand": 1,
+  "transcript_consequences": [
+    {
+      "acmg": {
+        "classification": "UncertainSignificance",
+        "counts": {
+          "benign_standalone": 0,
+          "benign_strong": 0,
+          "benign_supporting": 0,
+          "pathogenic_moderate": 0,
+          "pathogenic_strong": 0,
+          "pathogenic_supporting": 0,
+          "pathogenic_very_strong": 0
+        },
+        "criteria": [
+          {
+            "code": "PVS1",
+            "default_strength": "VeryStrong",
+            "details": {
+              "null_kind": "none"
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "VeryStrong",
+            "summary": "Not a null variant (nonsense/frameshift/canonical splice/start-lost/whole-gene deletion)"
+          },
+          {
+            "code": "PS1",
+            "default_strength": "Strong",
+            "details": {
+              "is_canonical_splice": false,
+              "is_missense": false
+            },
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Not a missense or canonical splice variant"
+          },
+          {
+            "code": "PS2",
+            "default_strength": "Strong",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires trio VCF with --proband/--mother/--father sample names to assess de novo status"
+          },
+          {
+            "code": "PS3",
+            "default_strength": "Strong",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires curated functional study evidence (in vitro/in vivo assays) — supply one with --functional-evidence"
+          },
+          {
+            "code": "PS4",
+            "default_strength": "Strong",
+            "details": {
+              "svi_note": "PS4 requires case-control statistics; ClinVar review stars are not a valid proxy. Disabled by default; opt in via config.use_clinvar_stars_as_ps4_proxy"
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "PS4 requires case-control statistics; not automatable from variant-level data"
+          },
+          {
+            "code": "PM2_Supporting",
+            "default_strength": "Moderate",
+            "details": {
+              "frequency_blocked": "gnomAD FILTER=AS_VQSR; the record failed gnomAD's own quality control and is not a measurement of a population frequency",
+              "frequency_blocked_site_level": true
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "PM2 not evaluated: gnomAD FILTER=AS_VQSR; the record failed gnomAD's own quality control and is not a measurement of a population frequency"
+          },
+          {
+            "code": "PM3",
+            "default_strength": "Moderate",
+            "details": {
+              "is_recessive_gene": true,
+              "proband_het": false,
+              "proband_hom_alt": false
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Proband genotype not available; PM3 requires trio VCF for compound-het analysis"
+          },
+          {
+            "code": "PM4",
+            "default_strength": "Moderate",
+            "details": {},
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Not a protein length-changing variant"
+          },
+          {
+            "code": "PM5",
+            "default_strength": "Moderate",
+            "details": {},
+            "direction": "Pathogenic",
+            "evaluated": true,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Not a missense variant"
+          },
+          {
+            "code": "PM6",
+            "default_strength": "Moderate",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Moderate",
+            "summary": "Requires trio VCF with at least one parent to assess assumed de novo status"
+          },
+          {
+            "code": "PP1",
+            "default_strength": "Supporting",
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Requires multi-generation pedigree with affection status to assess co-segregation"
+          },
+          {
+            "code": "PP3",
+            "default_strength": "Supporting",
+            "details": {
+              "evidence_lines": [],
+              "is_missense": false,
+              "pp3_source": "none"
+            },
+            "direction": "Pathogenic",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "PP3 requires REVEL (missense) or SpliceAI; neither available"
+          },
+          {
+            "code": "BA1",
+            "default_strength": "Standalone",
+            "details": {
+              "af_threshold": 0.005,
+              "frequency_blocked": "gnomAD FILTER=AS_VQSR; the record failed gnomAD's own quality control and is not a measurement of a population frequency",
+              "frequency_blocked_af": 0.99561,
+              "frequency_blocked_site_level": true,
+              "frequency_blocked_would_be_benign": true
+            },
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Standalone",
+            "summary": "BA1 not evaluated: gnomAD FILTER=AS_VQSR; the record failed gnomAD's own quality control and is not a measurement of a population frequency"
+          },
+          {
+            "code": "BS1",
+            "default_strength": "Strong",
+            "details": {
+              "af_threshold": 0.001,
+              "frequency_blocked": "gnomAD FILTER=AS_VQSR; the record failed gnomAD's own quality control and is not a measurement of a population frequency",
+              "frequency_blocked_af": 0.99561,
+              "frequency_blocked_site_level": true,
+              "frequency_blocked_would_be_benign": true
+            },
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "BS1 not evaluated: gnomAD FILTER=AS_VQSR; the record failed gnomAD's own quality control and is not a measurement of a population frequency"
+          },
+          {
+            "code": "BS3",
+            "default_strength": "Strong",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires curated functional study evidence showing no damaging effect — supply one with --functional-evidence"
+          },
+          {
+            "code": "BS4",
+            "default_strength": "Strong",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Strong",
+            "summary": "Requires multi-generation pedigree with affection status to assess lack of segregation"
+          },
+          {
+            "code": "BP2",
+            "default_strength": "Supporting",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "No companion variants available for in-trans/in-cis analysis"
+          },
+          {
+            "code": "BP3",
+            "default_strength": "Supporting",
+            "details": {
+              "is_inframe_indel": false
+            },
+            "direction": "Benign",
+            "evaluated": true,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Not an in-frame insertion or deletion"
+          },
+          {
+            "code": "BP4",
+            "default_strength": "Supporting",
+            "details": {
+              "bp4_source": "none",
+              "evidence_lines": [],
+              "is_missense": false
+            },
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "BP4 requires REVEL (missense) or SpliceAI; neither available"
+          },
+          {
+            "code": "BP5",
+            "default_strength": "Supporting",
+            "direction": "Benign",
+            "evaluated": false,
+            "met": false,
+            "strength": "Supporting",
+            "summary": "Requires case-level knowledge of other confirmed pathogenic variants explaining the phenotype"
+          }
+        ],
+        "shorthand": "VUS"
+      },
+      "biotype": "protein_coding",
+      "canonical": 1,
+      "ccds": "CCDS10398.1",
+      "clinvar": {
+        "phenotypes": [
+          "alpha_Thalassemia"
+        ],
+        "reviewStatus": "criteria_provided,_multiple_submitters,_no_conflicts",
+        "significance": [
+          "Benign"
+        ],
+        "soAccession": "SO:0001483",
+        "variantClass": "single_nucleotide_variant"
+      },
+      "consequence_terms": [
+        "upstream_gene_variant"
+      ],
+      "distance": 6,
+      "gencode_primary": 1,
+      "gene_id": "ENSG00000188536",
+      "gene_symbol": "HBA2",
+      "gnomad": {
+        "afrAf": 1.0,
+        "allAc": 142923,
+        "allAcXY": 75307,
+        "allAf": 0.999965,
+        "allAn": 142928,
+        "allAnXY": 75310,
+        "allHc": 71459,
+        "amrAf": 1.0,
+        "asjAf": 1.0,
+        "easAf": 1.0,
+        "faf95": 0.99561,
+        "faf95Max": 0.994288,
+        "filterAc0": false,
+        "filterInbreeding": false,
+        "filterVqsr": true,
+        "finAf": 1.0,
+        "lcr": false,
+        "midAf": 1.0,
+        "nfeAf": 0.999964,
+        "nonPar": false,
+        "remainingAf": 1.0,
+        "sasAf": 0.999914,
+        "segdup": true
+      },
+      "hgvsg": "chr16:g.172870G>C",
+      "impact": "MODIFIER",
+      "mane_select": "ENST00000251595.11",
+      "protein_id": "ENSP00000251595",
+      "strand": 1,
+      "transcript_id": "ENST00000251595",
+      "tsl": 1,
+      "variant_allele": "C"
+    }
+  ],
+  "variant_type": "Snv"
+}
+]
