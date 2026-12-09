@@ -64,6 +64,9 @@ def figure_split_audit() -> None:
             )
     ax.set_yticks([0.0, 1.0, 2.0])
     ax.set_yticklabels(["Healthy", "Benign", "BC"])
+    for label in ax.get_yticklabels():
+        label.set_horizontalalignment("left")
+    ax.tick_params(axis="y", length=0, pad=55)
     ax.set_ylim(-0.6, 2.6)
     ax.set_xlabel("Patient number")
     ax.set_title("Released split is class-blocked, not random")
