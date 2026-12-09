@@ -14,7 +14,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from sklearn.decomposition import PCA
 from sklearn.metrics import roc_curve
+from sklearn.preprocessing import StandardScaler
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pipeline_components  # noqa: F401,E402  (needed to unpickle CorrelationPruner)
@@ -96,6 +98,80 @@ def figure_split_audit() -> None:
         ax.text(bar.get_x() + bar.get_width() / 2, value + 0.015, f"{value:.2f}", ha="center", fontsize=8)
     ax.spines[["top", "right"]].set_visible(False)
     fig.savefig(FIGURES / "split_audit.png")
+    plt.close(fig)
+
+
+def figure_pca_split() -> None:
+    discovery = load_discovery()
+    audit = load_json(RESULTS / "audit.json")
+    features = feature_columns(discovery)
+    scaled = StandardScaler().fit_transform(discovery[features].to_numpy(dtype=float))
+    pca = PCA(n_components=2).fit(scaled)
+    scores = pca.transform(scaled)
+    explained = pca.explained_variance_ratio_ * 100
+    pids = patient_number(discovery["Patient ID"])
+    colors = {"train": "#2c7fb8", "test": "#d95f0e"}
+
+    fig, axes = plt.subplots(1, 3, figsize=(13.6, 4.0))
+
+    ax = axes[0]
+    for cohort in ["train", "test"]:
+        mask = discovery["Cohort"] == cohort
+        ax.scatter(
+            scores[mask, 0],
+            scores[mask, 1],
+            s=16,
+            color=colors[cohort],
+            alpha=0.75,
+            label=cohort,
+        )
+    ax.set_xlabel(f"PC1 ({explained[0]:.1f}% variance)")
+    ax.set_ylabel(f"PC2 ({explained[1]:.1f}% variance)")
+    ax.set_title("PCA: cohort shift along PC1")
+    ax.set_ylim(-45, 90)  # a few high-PC2 outliers are clipped for visibility
+    ax.legend(frameon=True, framealpha=0.9, loc="upper left")
+    ax.axhline(0, color="grey", linewidth=0.5, alpha=0.4)
+    ax.axvline(0, color="grey", linewidth=0.5, alpha=0.4)
+    knn = audit["split"]["knn_adversarial"]
+    ax.text(
+        0.98,
+        0.98,
+        f"adversarial AUC {audit['split']['adversarial_auc_overall']:.2f}\n"
+        f"k-NN permutation p = {knn['empirical_p']:.4f}",
+        transform=ax.transAxes,
+        fontsize=7,
+        ha="right",
+        va="top",
+        bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor="grey", alpha=0.8),
+    )
+    ax.spines[["top", "right"]].set_visible(False)
+
+    ax = axes[1]
+    for cohort in ["train", "test"]:
+        mask = discovery["Cohort"] == cohort
+        ax.scatter(pids[mask], scores[mask, 0], s=16, color=colors[cohort], alpha=0.75, label=cohort)
+    ax.set_xlabel("Patient number")
+    ax.set_ylabel(f"PC1 ({explained[0]:.1f}% variance)")
+    ax.set_title("PC1 tracks the patient/cohort order")
+    ax.legend(frameon=False, loc="upper right")
+    ax.axhline(0, color="grey", linewidth=0.5, alpha=0.4)
+    ax.axvline(260, color="black", linestyle="--", linewidth=0.9)
+    ax.spines[["top", "right"]].set_visible(False)
+
+    ax = axes[2]
+    for cohort in ["train", "test"]:
+        mask = (discovery["Cohort"] == cohort).to_numpy()
+        values = scores[mask, 0]
+        ax.hist(values, bins=30, density=True, alpha=0.45, color=colors[cohort], label=cohort)
+        ax.axvline(values.mean(), color=colors[cohort], linewidth=1.5, linestyle="--")
+    ax.set_xlabel(f"PC1 ({explained[0]:.1f}% variance)")
+    ax.set_ylabel("Density")
+    ax.set_title("PC1 distribution by cohort")
+    ax.legend(frameon=False)
+    ax.spines[["top", "right"]].set_visible(False)
+
+    fig.tight_layout()
+    fig.savefig(FIGURES / "pca_split.png")
     plt.close(fig)
 
 
@@ -223,6 +299,7 @@ def figure_shap() -> None:
 def main() -> None:
     ensure_dirs()
     figure_split_audit()
+    figure_pca_split()
     figure_roc()
     figure_performance_summary()
     figure_feature_families()

@@ -40,6 +40,14 @@ Adversarial validation (train vs test from the features):
 141 / 3,927 features have |standardised mean difference| > 0.5 between the
 released train and test sets.
 
+A PCA of the standardized features shows the cohort shift along PC1 (28.6% of
+the variance; `docs/figures/pca_split.png`). PC1 is positive for most training
+samples and negative for most test samples, and it tracks the patient-number
+order. A k-nearest-neighbour permutation test of the “random split, then
+renumber” hypothesis gives observed adversarial AUC 0.740 vs a null of
+0.496 ± 0.028 (95th percentile 0.543; empirical p ≈ 0.0005 over 2,000
+permutations). The cohorts are therefore not exchangeable in feature space.
+
 ## 2. Reproduction of the published model
 
 Released 439 features, released split, XGBoost `learning_rate=0.1`,
@@ -145,6 +153,7 @@ counts are in `results/feature_selection_reproduction.json`.
 ## 5. Figures
 
 * `docs/figures/split_audit.png` — patient-ID blocks and adversarial AUC.
+* `docs/figures/pca_split.png` — PCA cohort shift, PC1 vs patient order, and PC1 density.
 * `docs/figures/roc_comparison.png` — published vs corrected ROC curves.
 * `docs/figures/performance_summary.png` — AUC/sensitivity/specificity.
 * `docs/figures/feature_families.png` — published and corrected feature sets.

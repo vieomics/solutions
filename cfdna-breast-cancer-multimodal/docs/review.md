@@ -131,9 +131,23 @@ the 3,927 features reaches cross-validated AUC **0.750** overall, **0.804**
 within BC, **0.530** within benign and **0.891** within healthy.
 **141 / 3,927** features have an absolute standardised mean difference above
 0.5 between the splits. A random split should give an adversarial AUC near
-0.5. The consequence is that the released test set behaves like a
-later/batch-shifted holdout, not a random holdout, and its performance cannot
-be interpreted as the result of random split-half validation.
+0.5.
+
+The ID pattern could in principle be a renumbering artefact, so we tested the
+“random split, then renumber by cohort/class” hypothesis directly. A
+k-nearest-neighbour adversarial score gives observed AUC **0.740**, against a
+random-assignment null of **0.496 ± 0.028** (95th percentile 0.543; empirical
+p ≈ **0.0005** over 2,000 permutations). If the split had been random and only
+the IDs renumbered, the cohorts would be exchangeable in feature space. They
+are not.
+
+A PCA of the standardized features shows the same shift along PC1 (28.6% of
+the variance): PC1 is mostly positive for the training block and mostly
+negative for the test block, and it tracks the patient-number order
+(`docs/figures/pca_split.png`). The consequence is that the released test set
+behaves like a later/batch-shifted holdout, not a random holdout, and its
+performance cannot be interpreted as the result of random split-half
+validation.
 
 This matters because the test set is the main evidence for generalisation. A
 class-blocked split can make the test set easier or harder depending on how
