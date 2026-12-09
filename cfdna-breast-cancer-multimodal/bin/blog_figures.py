@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import ast
 import sys
 from pathlib import Path
 
@@ -102,6 +103,58 @@ def matched_k() -> None:
     plt.close(fig)
 
 
+def fair_comparison() -> None:
+    frame = pd.read_csv(RESULTS / "blog_full_feature_comparison.csv")
+    frame = frame.sort_values("auc", ascending=False).reset_index(drop=True)
+    reference = frame[frame["group"] == "ME21"].iloc[0]
+    x = np.arange(len(frame))
+
+    def errors(column):
+        low = np.array([ast.literal_eval(v)[0] for v in frame[column]])
+        high = np.array([ast.literal_eval(v)[1] for v in frame[column]])
+        values = frame[column.replace("_ci", "")].to_numpy()
+        return np.vstack([values - low, high - values])
+
+    fig, axes = plt.subplots(1, 2, figsize=(12.5, 4.4), sharex=True)
+    labels = [f"{row.group}\n({int(row.n_features)} features)" for row in frame.itertuples()]
+
+    axes[0].bar(
+        x,
+        frame["auc"],
+        yerr=errors("auc_ci"),
+        capsize=3,
+        color=["#d95f0e" if g == "ALL" else "#1f78b4" for g in frame["group"]],
+    )
+    axes[0].axhline(reference["auc"], color="black", linestyle="--", linewidth=1)
+    axes[0].text(len(frame) - 0.5, reference["auc"] + 0.01, "ME21", ha="right", fontsize=8)
+    axes[0].set_ylabel("AUC")
+    axes[0].set_title("AUC with the full feature set of each assay/combination")
+    axes[0].set_ylim(0.65, 1.0)
+
+    axes[1].bar(
+        x,
+        frame["sensitivity"],
+        yerr=errors("sensitivity_ci"),
+        capsize=3,
+        color=["#d95f0e" if g == "ALL" else "#33a02c" for g in frame["group"]],
+    )
+    axes[1].axhline(reference["sensitivity"], color="black", linestyle="--", linewidth=1)
+    axes[1].text(len(frame) - 0.5, reference["sensitivity"] + 0.02, "ME21", ha="right", fontsize=8)
+    axes[1].set_ylabel("Sensitivity at 95% specificity")
+    axes[1].set_title("Operating point at 95% specificity")
+    axes[1].set_ylim(0.0, 1.0)
+
+    for ax in axes:
+        ax.set_xticks(x)
+        ax.set_xticklabels(labels, rotation=25, ha="right", fontsize=7)
+        ax.grid(axis="y", alpha=0.25)
+        ax.spines[["top", "right"]].set_visible(False)
+    fig.suptitle("Single assay vs combinations: no fixed feature cap", y=1.02)
+    fig.tight_layout()
+    fig.savefig(FIGURES / "blog_fair_comparison.png")
+    plt.close(fig)
+
+
 def model_comparison() -> None:
     frame = pd.read_csv(RESULTS / "blog_model_comparison.csv").sort_values("auc_mean", ascending=False)
     x = np.arange(len(frame))
@@ -158,6 +211,7 @@ def main() -> None:
     ensure_dirs()
     family_ablation()
     matched_k()
+    fair_comparison()
     model_comparison()
     importance_family()
     print("blog figures written to", FIGURES)

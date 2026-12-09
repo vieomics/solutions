@@ -75,6 +75,7 @@ pixi run feature-selection   # optional: re-run the authors' stable selection (~
 pixi run blog               # family/top-k ablation + model comparison (~12 min)
 pixi run blog-matched-k     # same-feature-budget comparison (~2 min)
 pixi run blog-model-paired  # paired model comparisons (~1 min)
+pixi run blog-fair          # full-feature vs tuned-k assay comparison (~15 min)
 pixi run blog-figures       # blog figures
 ```
 
@@ -105,6 +106,7 @@ docs/figures/
 ├── shap_top20.png
 ├── blog_family_ablation.png
 ├── blog_matched_k.png
+├── blog_fair_comparison.png
 ├── blog_model_comparison.png
 └── blog_importance_family.png
 ```
@@ -170,8 +172,13 @@ enough and whether LightGBM/XGBoost change the answer. Headline results:
 - **84 ME21 features alone:** AUC 0.903 ± 0.005, sensitivity 0.533 at 95%
   specificity.
 - **84 features selected from all families:** AUC 0.911 ± 0.013. Paired ΔAUC
-  vs ME21: +0.001 (95% CI −0.029 to +0.032). At a small budget, combining
+  vs ME21: +0.001 (95% CI −0.029 to +0.032). At that small budget, combining
   assays does not help.
+- **Full feature set per assay/combination (fair comparison):** ALL 0.952,
+  ME21 0.910, TMD+ME21+EM 0.909, CNA+T_CNA 0.880, T_CNA 0.877, EM 0.858,
+  TMD 0.750, CNA 0.742. ME21 ties TMD+ME21+EM on AUC, but the combination has
+  much better sensitivity at 95% specificity (0.685 vs 0.546); ALL is
+  significantly better than ME21 (ΔAUC +0.042, p < 0.001).
 - **200 / 500 / all features:** AUC 0.926 / 0.933 / 0.948. Combining assays
   helps at larger budgets, but with diminishing returns.
 - **Model comparison at k=200:** XGBoost 0.926, HistGradientBoosting 0.924,
@@ -182,8 +189,8 @@ enough and whether LightGBM/XGBoost change the answer. Headline results:
   CNA, 10% ME21 and 10% EM.
 
 Figures: `docs/figures/blog_family_ablation.png`,
-`blog_matched_k.png`, `blog_model_comparison.png`,
-`blog_importance_family.png`.
+`blog_matched_k.png`, `blog_fair_comparison.png`,
+`blog_model_comparison.png`, `blog_importance_family.png`.
 
 ## Layout
 
@@ -203,6 +210,7 @@ cfdna-breast-cancer-multimodal/
 │   ├── blog_benchmark.py
 │   ├── blog_matched_k.py
 │   ├── blog_model_paired.py
+│   ├── blog_fair_comparison.py
 │   └── blog_figures.py
 ├── data/
 │   ├── README.md
