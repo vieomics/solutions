@@ -310,7 +310,6 @@ def main() -> None:
     summary = {
         "best_small": best_small,
         "best_single_assay": best_single,
-        "paired_all_vs_best_single": "see blog_matched_k_paired.csv",
         "best_model": best_model_name,
         "model_paired_vs_xgboost": model_paired,
         "validation_note": "external validation is optional for the blog; the CV estimate is the primary comparison",

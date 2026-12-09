@@ -2,8 +2,8 @@
 
 This note uses the released cfDNA feature tables but does **not** re-litigate
 the paper’s train/test split. The question is practical: with this dataset, how
-few features are enough, which assay family carries the signal, and does the
-model choice matter?
+many features each assay needs, which assay family carries the signal, and does
+the model choice matter?
 
 ## Data and evaluation
 
@@ -15,40 +15,17 @@ model choice matter?
   - TMD: 446 targeted methylation probes
   - ME21: 84 cleavage-site PWM values
   - EM: 256 4-mer end motifs
-- Evaluation: repeated stratified 5-fold CV (2 repeats), with `SelectKBest`
-  and the classifier refit inside every training fold. No test set is used for
-  model selection.
+- Evaluation: repeated stratified 5-fold CV (2 repeats). The feature-budget
+  analysis refits `SelectKBest` and the classifier inside every training fold;
+  the full-feature comparison uses every feature in each group. No test set is
+  used for model selection.
 - Primary metric: AUC. Secondary: sensitivity at 95% specificity, using a
   threshold chosen from the out-of-fold predictions.
 
-## 1. A single assay can match a mixed panel at a small budget
-
-At the best single-assay budget — **84 ME21 features** — the comparison is:
+## 1. More features help, with diminishing returns
 
 | Feature set | k | AUC | Sens. at 95% spec. |
 |---|---:|---:|---:|
-| ALL | 84 | 0.911 ± 0.013 | 0.570 |
-| ME21 | 84 | 0.903 ± 0.005 | 0.533 |
-| TMD+ME21+EM | 84 | 0.883 ± 0.003 | 0.524 |
-| T_CNA | 84 | 0.843 ± 0.009 | 0.222 |
-| CNA+T_CNA | 84 | 0.839 ± 0.001 | 0.234 |
-| EM | 84 | 0.837 ± 0.003 | 0.458 |
-| TMD | 84 | 0.735 ± 0.012 | 0.227 |
-| CNA | 84 | 0.661 ± 0.024 | 0.115 |
-
-Paired bootstrap, ALL vs ME21 at 84 features: **ΔAUC = +0.001** (95% CI
-−0.029 to +0.032; p = 0.93). At this budget, adding the other assays does not
-improve ranking performance.
-
-This is the opposite of the published panel’s composition: the published 439
-features are **299 CNA, 65 T_CNA, 57 EM, 10 TMD and 8 ME21** — mostly CNA — yet
-CNA alone is the weakest family.
-
-## 2. More features help, but with diminishing returns
-
-| Feature set | k | AUC | Sens. at 95% spec. |
-|---|---:|---:|---:|
-| ME21 | 84 | 0.903 | 0.533 |
 | ALL | 100 | 0.912 | 0.535 |
 | ALL | 200 | 0.926 | 0.626 |
 | ALL | 500 | 0.933 | 0.661 |
@@ -57,23 +34,22 @@ CNA alone is the weakest family.
 | TMD+ME21+EM | 786 | 0.903 | 0.676 |
 | CNA | 2,691 | 0.729 | 0.187 |
 
-The 200–500 feature range captures most of the performance. Going from 500 to
-all 3,927 features adds about **+0.015 AUC**; going from 84 ME21 features to
-200 all-family features adds about **+0.023**. The last few thousand features
-are not free, but they are not useless either. The practical sweet spot for a
-compact panel is around **200 features**.
+The 200–500 feature range captures most of the performance. Going from 200 to
+500 features adds about **+0.007 AUC**; going from 500 to all 3,927 features
+adds about **+0.015**. The last few thousand features are not free, but they
+are not useless either. The practical sweet spot for a compact panel is around
+**200 features**.
 
 `TMD+ME21+EM` is interesting: at 500–786 features it has a similar AUC
 (~0.90) but a higher sensitivity at 95% specificity (0.63–0.68) than ME21 alone
 (0.53). That is a different operating point, not a better ranking model.
 
-## 3. Fair comparison: full features vs tuned budget
+## 2. Fair comparison: full features vs tuned budget
 
-The 84-feature comparison in the previous section is a stress test: it forces
-every assay to the same small budget. That can understate combinations. A
-fairer comparison gives each assay/combination every feature it has, and
-separately lets each group choose its own feature budget by an inner CV
-(“tuned-k”).
+The feature-budget curve shows that the best k is at or near the full set for
+every group. A fair comparison therefore gives each assay/combination every
+feature it has, and separately lets each group choose its own feature budget by
+an inner CV (“tuned-k”).
 
 ### Full feature set per assay/combination
 
@@ -88,8 +64,8 @@ separately lets each group choose its own feature budget by an inner CV
 | TMD | 446 | 0.750 (0.709–0.791) | 0.267 |
 | CNA | 2,691 | 0.742 (0.699–0.783) | 0.234 |
 
-At full size, ME21 (84 features) is essentially tied with the non-CNA
-combination TMD+ME21+EM (786 features) on AUC: 0.910 vs 0.909. It is better
+At full size, ME21 is essentially tied with the non-CNA combination
+TMD+ME21+EM on AUC: 0.910 vs 0.909. It is better
 than CNA+T_CNA (0.880) and the single copy-number families. The full multimodal
 panel, ALL, is significantly higher at 0.952. At 95% specificity, the
 combination also has a much better operating point: ALL 0.755 and
@@ -108,13 +84,13 @@ Paired AUC differences vs ME21:
 ### Why not a separate tuned-k loop?
 
 The family-ablation curve already shows that the best k is at or near the full
-set for every group: CNA 2,691/2,691; T_CNA 450/450; TMD 446/446; ME21 84/84;
+set for every group: CNA 2,691/2,691; T_CNA 450/450; TMD 446/446; ME21 at its full set;
 CNA+T_CNA 3,141/3,141; ALL 3,927/3,927. The only near-ties are EM (200 vs 256,
 ΔAUC 0.002) and TMD+ME21+EM (500 vs 786, ΔAUC 0.001). A nested budget search
 would therefore spend a lot of compute for negligible movement. The
 full-feature comparison above is effectively the tuned-budget comparison.
 
-## 4. LightGBM does not beat XGBoost
+## 3. LightGBM does not beat XGBoost
 
 Model comparison on ALL, k = 200:
 
@@ -132,7 +108,7 @@ The choice of gradient-boosting library is not the main lever. A simpler model
 (random forest, logistic regression) is significantly worse, but the gap is
 modest.
 
-## 5. Which assay families dominate the ranking?
+## 4. Which assay families dominate the ranking?
 
 Share of selected features by family:
 
@@ -152,15 +128,13 @@ individual family.
 
 ## Answers
 
-1. **Can a small single assay match the larger panel?**
-   At a small 84-feature budget, yes: ME21 (0.903) is statistically
-   indistinguishable from an 84-feature all-family panel (0.911). At full
-   feature sets, ME21 (0.910) still ties the non-CNA combination
-   TMD+ME21+EM (0.909), but the full multimodal panel ALL is significantly
-   better (0.952; ΔAUC +0.042, p < 0.001). At 95% specificity the gap is
-   larger: ALL 0.755 and TMD+ME21+EM 0.685 vs ME21 0.546. So a single assay
-   can match some combinations, but the full panel still wins — especially at
-   the high-specificity operating point.
+1. **Can a single assay match the larger panel?**
+   At full feature sets, ME21 (0.910) ties the non-CNA combination
+   TMD+ME21+EM (0.909) on AUC, but the combination has much better sensitivity
+   at 95% specificity (0.685 vs 0.546). The full multimodal panel ALL is
+   significantly better (0.952; ΔAUC +0.042, p < 0.001). So a single assay can
+   match some combinations on ranking, but the full panel still wins —
+   especially at the high-specificity operating point.
 2. **Does LightGBM/XGBoost improve performance?**
    No meaningful gain. XGBoost, LightGBM and HistGradientBoosting are tied
    within noise; LightGBM is not better. The feature family and feature budget

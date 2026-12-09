@@ -53,7 +53,6 @@ def main() -> None:
     best_row = paired_frame[paired_frame["model"] == best_non_xgb["model"]].iloc[0]
     summary["best_model"] = frame.iloc[0]["model"]
     summary["model_paired_vs_xgboost"] = best_row.to_dict()
-    summary["paired_all_vs_best_single"] = "see blog_matched_k_paired.csv"
     write_json(summary_path, summary)
 
 

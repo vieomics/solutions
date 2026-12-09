@@ -76,33 +76,6 @@ def family_ablation() -> None:
     plt.close(fig)
 
 
-def matched_k() -> None:
-    frame = pd.read_csv(RESULTS / "blog_matched_k.csv").sort_values("auc_mean", ascending=False)
-    x = np.arange(len(frame))
-    width = 0.36
-    fig, ax = plt.subplots(figsize=(9.0, 4.0))
-    ax.bar(x - width / 2, frame["auc_mean"], width, yerr=frame["auc_sd"], label="AUC", color="#1f78b4", capsize=3)
-    ax.bar(
-        x + width / 2,
-        frame["sensitivity_mean"],
-        width,
-        yerr=frame["sensitivity_sd"],
-        label="Sensitivity at 95% specificity",
-        color="#33a02c",
-        capsize=3,
-    )
-    ax.set_xticks(x)
-    ax.set_xticklabels(frame["group"], rotation=20, ha="right")
-    ax.set_ylim(0.0, 1.0)
-    ax.set_ylabel("Value")
-    k = int(frame["k"].iloc[0])
-    ax.set_title(f"Same ~{k}-feature budget: single assay vs combinations")
-    ax.legend(frameon=False, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.28))
-    ax.spines[["top", "right"]].set_visible(False)
-    fig.savefig(FIGURES / "blog_matched_k.png")
-    plt.close(fig)
-
-
 def fair_comparison() -> None:
     frame = pd.read_csv(RESULTS / "blog_full_feature_comparison.csv")
     frame = frame.sort_values("auc", ascending=False).reset_index(drop=True)
@@ -210,7 +183,6 @@ def importance_family() -> None:
 def main() -> None:
     ensure_dirs()
     family_ablation()
-    matched_k()
     fair_comparison()
     model_comparison()
     importance_family()

@@ -1,11 +1,9 @@
 #!/usr/bin/env python
 """Fair assay-vs-combination comparison at each group's full feature set.
 
-The earlier matched-k analysis forced every assay to 84 features.  This script
-removes that artificial cap: each single assay and each combination uses every
-feature it has.  The family-ablation curve already shows that the best k is at
-or near the full set for every group, so this is also the tuned-budget
-comparison in practice.
+Each single assay and each combination uses every feature it has. The
+family-ablation curve already shows that the best k is at or near the full set
+for every group, so this is also the tuned-budget comparison in practice.
 
 Evaluation uses repeated stratified 5-fold CV with the same outer folds for all
 groups.  No test set is used for model selection.
