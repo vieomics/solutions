@@ -1,0 +1,18 @@
+# local artifacts (large / generated)
+/data/
+/work/
+/logs/
+**/results/
+.nextflow/
+.nextflow.log*
+*.log
+*.sra
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+*.vcf.gz
+*.vcf.gz.tbi
+03-ml-analysis/data/wang9/bam.list
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+protocol,knn_auc,dt_auc
+paper_test_peek,0.86,0.71
+clean_cv,0.60,0.51
+label_shuffle_test_peek,0.83,0.79
