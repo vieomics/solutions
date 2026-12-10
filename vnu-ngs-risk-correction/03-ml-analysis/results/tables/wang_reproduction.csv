@@ -1,0 +1,5 @@
+setting,accuracy,sensitivity,specificity
+Wang 2018,70.8,80.1,63.0
+ours linear C=0.1,66.6,75.3,56.4
+ours linear balanced,64.3,66.4,61.8
+ours RBF grid,60.0,77.2,39.9

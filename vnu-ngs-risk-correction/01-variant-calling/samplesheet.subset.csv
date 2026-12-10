@@ -1,0 +1,5 @@
+sample,patient,status,sex,lane,platform,fastq_1
+SRR6996662,SRR6996662,normal,M,L1,ION_TORRENT,/scratch/data/solutions/vnu-ngs-risk-correction/data/fastq/SRR6996662.fastq.gz
+SRR6996663,SRR6996663,normal,M,L1,ION_TORRENT,/scratch/data/solutions/vnu-ngs-risk-correction/data/fastq/SRR6996663.fastq.gz
+SRR6996664,SRR6996664,normal,M,L1,ION_TORRENT,/scratch/data/solutions/vnu-ngs-risk-correction/data/fastq/SRR6996664.fastq.gz
+SRR6996665,SRR6996665,normal,M,L1,ION_TORRENT,/scratch/data/solutions/vnu-ngs-risk-correction/data/fastq/SRR6996665.fastq.gz

@@ -1,0 +1,3 @@
+metric,before,after
+PASS_SNVs_per_sample,54.1,54.1
+PASS_indels_per_sample,95.8,66.9

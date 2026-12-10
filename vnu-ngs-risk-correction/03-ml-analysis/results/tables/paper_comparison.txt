@@ -1,0 +1,33 @@
+component	value
+cohort_sites	188
+paper_sites	135
+overlapping_sites	101
+common_samples	139
+genotypes_compared	14039
+genotype_concordance	96.3%
+allele_freq_pearson_r	0.963
+wang_selected	n=9
+vnu_selected	n=8
+selected_overlap	n=0
+
+# per-site concordance (lowest first)
+chr2:622723:A:G	45.3%	63/139
+chr2:634905:T:C	52.5%	73/139
+chr2:638190:A:G	66.9%	93/139
+chr3:64719689:C:T	68.3%	95/139
+chr19:33831192:A:G	79.9%	111/139
+chr5:173935454:T:C	81.3%	113/139
+chr2:638144:G:T	82.7%	115/139
+chr16:53805223:T:C	87.1%	121/139
+chr16:6191182:G:A	87.1%	121/139
+chr2:638107:G:A	87.1%	121/139
+chr2:59075686:A:G	87.8%	122/139
+chr11:8583046:T:C	89.9%	125/139
+chr14:61441358:T:C	92.1%	128/139
+chr1:72372846:A:G	94.2%	131/139
+chr2:635004:C:T	94.2%	131/139
+chr17:80617225:C:T	95.0%	132/139
+chr18:60246201:G:A	95.0%	132/139
+chr19:33818627:A:G	95.0%	132/139
+chr5:75719417:T:G	95.0%	132/139
+chr17:80617311:A:C	95.7%	133/139

@@ -1,0 +1,401 @@
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  71  75  76
+  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  50  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  63  71  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  51  52  53  54  55  63  75
+  76  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  29  30  31  40  44  49  52  53  54  55  63
+  69  71  75  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  62  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  63  75  76
+  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  29  30  31  40  44  49  52  53  54  55  63
+  71  75  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  21  25  26  40  44  49  51  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  71  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  50  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  71  75  76
+  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  50  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  63  71  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  51  52  53  54  55  63  75
+  76  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  29  30  31  40  44  49  52  53  54  55  63
+  69  71  75  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  62  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  63  75  76
+  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  29  30  31  40  44  49  52  53  54  55  63
+  71  75  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  21  25  26  40  44  49  51  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  71  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  50  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  71  75  76
+  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  50  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  63  71  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  51  52  53  54  55  63  75
+  76  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  29  30  31  40  44  49  52  53  54  55  63
+  69  71  75  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  62  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  52  53  54  55  63  75  76
+  79  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  29  30  31  40  44  49  52  53  54  55  63
+  71  75  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  50  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  21  25  26  40  44  49  51  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 125 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  62  63  71  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  42  44  49  50  52  53  54  55  63  75
+  76  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  52  53  54  55  63  75  76  79
+  94 101 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:110: UserWarning: Features [  0   3   4   5   6  25  26  40  44  49  51  52  53  54  55  63  75  76
+  79  94 106 110 111 114 115 117 133] are constant.
+  warnings.warn("Features %s are constant." % constant_features_idx, UserWarning)
+/home/river/.local/lib/python3.10/site-packages/sklearn/feature_selection/_univariate_selection.py:111: RuntimeWarning: invalid value encountered in divide
+  f = msb / msw
+n=139  features=136  pos=75/139
+
+Paper 'selected' 8 features: ['rs6445486', 'rs34749134', 'rs3817334', 'rs657538', 'rs79090609', 'rs1957894', 'rs147340331', 'rs1421085']
+
+=== Honest 5-fold CV (all 136 features) ===
+  svm  acc=51.9±6.9  sens=73.1±13.4  spec=27.3±11.4  auc=45.3±9.1
+  knn  acc=52.8±7.5  sens=63.7±8.9  spec=40.2±13.5  auc=49.8±9.2
+  dt   acc=55.7±10.9  sens=56.3±16.4  spec=55.1±11.1  auc=55.7±10.5
+  lr   acc=53.1±7.8  sens=56.5±10.9  spec=49.1±10.7  auc=53.5±7.9
+
+=== 5-fold CV on paper's 8 selected features (selection already leaked) ===
+  svm  acc=61.9±6.5  sens=94.7±7.3  spec=23.5±13.3  auc=54.0±11.5
+  knn  acc=58.6±8.8  sens=64.3±13.0  spec=52.1±17.6  auc=60.7±10.1
+  dt   acc=57.0±8.1  sens=63.2±11.8  spec=49.9±11.9  auc=56.9±8.8
+
+=== Nested selection (SelectKBest k=8 inside folds) ===
+  svm  acc=59.3±11.8  sens=73.1±18.3  spec=43.1±18.8  auc=58.1±11.3
+  knn  acc=57.8±9.9  sens=69.3±17.1  spec=44.4±18.8  auc=58.1±10.5
+  dt   acc=55.1±10.4  sens=58.1±18.3  spec=51.6±19.4  auc=57.6±11.3
+
+=== Label-shuffle control (all features, 5 seeds) ===
+  svm  acc=56.5±7.8  sens=80.5±10.5  spec=28.3±13.3  auc=46.0±9.6
+  knn  acc=47.3±8.5  sens=40.3±10.7  spec=55.6±12.5  auc=47.2±9.3
+  dt   acc=52.5±9.0  sens=56.0±10.8  spec=48.4±14.3  auc=52.2±9.2
+
+Wang 2018 reference (SVM, 5-fold): acc=70.77  sens=80.09  spec=63.02
